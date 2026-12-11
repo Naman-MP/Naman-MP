@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 156" width="440" height="156" role="img" aria-labelledby="card-01-business-title">
+  <title id="card-01-business-title">Business-Builder Agent — QUEST 01 · ACTIVE SPRINT</title>
+  <defs>
+    <linearGradient id="focalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#2E2921"/>
+      <stop offset="100%" stop-color="#5E5443"/>
+    </linearGradient>
+    <clipPath id="cardHeaderClip"><rect x="10" y="10" width="420" height="20"/></clipPath>
+  </defs>
+  <style>
+    .sprite-idle { animation: spriteStep 1.2s steps(2, end) infinite; }
+    .sparkle-a { animation: sparkleFlipA 1.2s steps(2, end) infinite; }
+    .sparkle-b { animation: sparkleFlipB 1.2s steps(2, end) infinite; }
+    @keyframes spriteStep {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes sparkleFlipA {
+      0% { opacity: 0.95; }
+      50% { opacity: 0.15; }
+      100% { opacity: 0.95; }
+    }
+    @keyframes sparkleFlipB {
+      0% { opacity: 0.15; }
+      50% { opacity: 0.95; }
+      100% { opacity: 0.15; }
+    }
+    
+    .header-sheen { animation: headerSweep 3.8s linear infinite; }
+    .prog-b1 { animation: progStep1 2.0s steps(1, end) infinite; }
+    .prog-b2 { animation: progStep2 2.0s steps(1, end) infinite; }
+    .prog-b3 { animation: progStep3 2.0s steps(1, end) infinite; }
+    @keyframes headerSweep {
+      0% { transform: translateX(-80px); opacity: 0.0; }
+      18% { opacity: 0.30; }
+      82% { opacity: 0.30; }
+      100% { transform: translateX(440px); opacity: 0.0; }
+    }
+    @keyframes progStep1 {
+      0%, 74% { opacity: 1; }
+      75%, 99% { opacity: 0.25; }
+      100% { opacity: 1; }
+    }
+    @keyframes progStep2 {
+      0%, 24% { opacity: 1; }
+      25%, 49% { opacity: 0.25; }
+      50%, 100% { opacity: 1; }
+    }
+    @keyframes progStep3 {
+      0%, 49% { opacity: 0.25; }
+      50%, 99% { opacity: 1; }
+      100% { opacity: 0.25; }
+    }
+        
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    </style>
+
+  <!-- Full-bleed opaque plate for GitHub Light / Dark Default / Dark Dimmed safety -->
+  <rect width="440" height="156" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <polygon points="8,4 432,4 432,8 436,8 436,148 432,148 432,152 8,152 8,148 4,148 4,8 8,8" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M8 4h424v2h-424zM8 150h424v2h-424zM4 8h2v140h-2zM434 8h2v140h-2zM6 6h2v2h-2zM6 6h2v2h-2zM432 6h2v2h-2zM432 6h2v2h-2zM6 148h2v2h-2zM6 148h2v2h-2zM432 148h2v2h-2zM432 148h2v2h-2z" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M12 8h416v2h-416zM12 146h416v2h-416zM8 12h2v132h-2zM430 12h2v132h-2zM10 10h2v2h-2zM428 10h2v2h-2zM10 144h2v2h-2zM428 144h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+
+  <!-- Top Cartridge Header -->
+  <g>
+    <rect x="10" y="10" width="420" height="20" fill="url(#focalGrad)" shape-rendering="crispEdges"/>
+    <g clip-path="url(#cardHeaderClip)">
+      <polygon class="header-sheen" points="10,10 48,10 32,30 -6,30" fill="#F5EFE0" opacity="0.0"/>
+    </g>
+    <rect x="10" y="30" width="420" height="2" fill="#4D463B" shape-rendering="crispEdges"/>
+    <path d="M20 15h2v2h-2zM18 17h6v2h-6zM16 19h10v2h-10zM18 21h6v2h-6zM20 23h2v2h-2z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <text x="32" y="24" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="700" fill="#F5EFE0">QUEST 01 · ACTIVE SPRINT</text>
+    <rect x="330" y="15" width="22" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="330" y="19" width="22" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="330" y="23" width="22" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    <text x="422" y="24" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#F5EFE0">[ ACTIVE ]</text>
+  </g>
+
+  <!-- 8-Bit Sprite Chamber -->
+  <g>
+    <polygon points="16,38 72,38 72,40 74,40 74,104 72,104 72,106 16,106 16,104 14,104 14,40 16,40" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M16 38h56v2h-56zM16 104h56v2h-56zM14 40h2v64h-2zM72 40h2v64h-2zM14 40h2v0h-2zM16 38h0v2h-0zM72 40h2v0h-2zM72 38h0v2h-0zM14 104h2v0h-2zM16 104h0v2h-0zM72 104h2v0h-2zM72 104h0v2h-0z" fill="#4D463B" shape-rendering="crispEdges"/>
+    <rect x="26" y="98" width="36" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sparkle-a"><path d="M20 43h1v1h-1zM19 44h3v1h-3zM20 45h1v1h-1z" fill="#000000" shape-rendering="crispEdges"/></g>
+    <g class="sparkle-b"><path d="M67 91h1v1h-1zM66 92h3v1h-3zM67 93h1v1h-1z" fill="#4D463B" shape-rendering="crispEdges"/></g>
+    <g class="sprite-idle">
+      <path d="M26 47h36v3h-36zM23 50h3v3h-3zM29 50h6v3h-6zM38 50h6v3h-6zM47 50h6v3h-6zM56 50h3v3h-3zM62 50h3v3h-3zM23 53h3v3h-3zM29 53h6v3h-6zM38 53h6v3h-6zM47 53h6v3h-6zM56 53h3v3h-3zM62 53h3v3h-3zM20 56h6v3h-6zM29 56h6v3h-6zM38 56h6v3h-6zM47 56h6v3h-6zM56 56h3v3h-3zM62 56h6v3h-6zM20 59h3v3h-3zM65 59h3v3h-3zM23 62h3v3h-3zM62 62h3v3h-3zM23 65h3v3h-3zM29 65h3v3h-3zM56 65h3v3h-3zM62 65h3v3h-3zM23 68h3v3h-3zM29 68h3v3h-3zM35 68h3v3h-3zM41 68h6v3h-6zM50 68h3v3h-3zM56 68h3v3h-3zM62 68h3v3h-3zM23 71h3v3h-3zM29 71h3v3h-3zM38 71h12v3h-12zM56 71h3v3h-3zM62 71h3v3h-3zM23 74h3v3h-3zM29 74h3v3h-3zM35 74h3v3h-3zM38 74h3v3h-3zM47 74h3v3h-3zM50 74h3v3h-3zM56 74h3v3h-3zM62 74h3v3h-3zM23 77h3v3h-3zM29 77h3v3h-3zM38 77h12v3h-12zM56 77h3v3h-3zM62 77h3v3h-3zM23 80h3v3h-3zM29 80h3v3h-3zM35 80h3v3h-3zM41 80h6v3h-6zM50 80h3v3h-3zM56 80h3v3h-3zM62 80h3v3h-3zM23 83h3v3h-3zM29 83h3v3h-3zM56 83h3v3h-3zM62 83h3v3h-3zM23 86h3v3h-3zM29 86h9v3h-9zM50 86h9v3h-9zM62 86h3v3h-3zM20 89h6v3h-6zM62 89h6v3h-6zM20 92h48v3h-48z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M26 50h3v3h-3zM35 50h3v3h-3zM44 50h3v3h-3zM53 50h3v3h-3zM59 50h3v3h-3zM26 53h3v3h-3zM35 53h3v3h-3zM44 53h3v3h-3zM53 53h3v3h-3zM59 53h3v3h-3zM26 56h3v3h-3zM35 56h3v3h-3zM44 56h3v3h-3zM53 56h3v3h-3zM59 56h3v3h-3zM26 62h36v3h-36zM26 65h3v3h-3zM59 65h3v3h-3zM26 68h3v3h-3zM59 68h3v3h-3zM26 71h3v3h-3zM59 71h3v3h-3zM26 74h3v3h-3zM59 74h3v3h-3zM26 77h3v3h-3zM59 77h3v3h-3zM26 80h3v3h-3zM59 80h3v3h-3zM26 83h3v3h-3zM59 83h3v3h-3zM26 86h3v3h-3zM38 86h12v3h-12zM59 86h3v3h-3z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M23 59h42v3h-42zM26 89h36v3h-36z" fill="#24211C" shape-rendering="crispEdges"/>
+      <path d="M32 65h24v3h-24zM32 68h3v3h-3zM38 68h3v3h-3zM47 68h3v3h-3zM53 68h3v3h-3zM32 71h6v3h-6zM50 71h6v3h-6zM32 74h3v3h-3zM41 74h6v3h-6zM53 74h3v3h-3zM32 77h6v3h-6zM50 77h6v3h-6zM32 80h3v3h-3zM38 80h3v3h-3zM47 80h3v3h-3zM53 80h3v3h-3zM32 83h24v3h-24z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    </g>
+  </g>
+
+  <!-- Project Title & Engineering Mechanism -->
+  <text x="86" y="52" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.2" font-weight="700" fill="#000000">Business-Builder Agent</text>
+  <text x="86" y="69" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">Autonomous AI agent that plans, scaffolds,</text>
+  <text x="86" y="83" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">and builds a business end-to-end.</text>
+  <g>
+    <text x="86" y="101" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.0" font-weight="700" fill="#4D463B">PROGRESS</text>
+    <polygon points="140,92 372,92 372,94 374,94 374,102 372,102 372,104 140,104 140,102 138,102 138,94 140,94" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M140 92h232v2h-232zM140 102h232v2h-232zM138 94h2v8h-2zM372 94h2v8h-2zM138 94h2v0h-2zM140 92h0v2h-0zM372 94h2v0h-2zM372 92h0v2h-0zM138 102h2v0h-2zM140 102h0v2h-0zM372 102h2v0h-2zM372 102h0v2h-0z" fill="#4D463B" shape-rendering="crispEdges"/>
+    <rect x="143" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="155" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="167" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="179" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="191" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="203" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="215" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="227" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="239" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="251" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="263" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="275" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect class="prog-b1" x="287" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect class="prog-b2" x="299" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect class="prog-b3" x="311" y="95" width="9" height="6" fill="url(#focalGrad)" shape-rendering="crispEdges"/><rect x="323" y="95" width="9" height="6" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="335" y="95" width="9" height="6" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="347" y="95" width="9" height="6" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="359" y="95" width="9" height="6" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    <text x="424" y="101" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.0" font-weight="700" fill="#000000">75% XP</text>
+  </g>
+
+  <!-- Bottom Tech Stack Pills -->
+  <rect x="14" y="112" width="412" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <g>
+  <polygon points="16,120 68,120 68,122 70,122 70,138 68,138 68,140 16,140 16,138 14,138 14,122 16,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M16 120h52v2h-52zM16 138h52v2h-52zM14 122h2v16h-2zM68 122h2v16h-2zM14 122h2v0h-2zM16 120h0v2h-0zM68 122h2v0h-2zM68 120h0v2h-0zM14 138h2v0h-2zM16 138h0v2h-0zM68 138h2v0h-2zM68 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="42" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">Python</text>
+</g><g>
+  <polygon points="78,120 150,120 150,122 152,122 152,138 150,138 150,140 78,140 78,138 76,138 76,122 78,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M78 120h72v2h-72zM78 138h72v2h-72zM76 122h2v16h-2zM150 122h2v16h-2zM76 122h2v0h-2zM78 120h0v2h-0zM150 122h2v0h-2zM150 120h0v2h-0zM76 138h2v0h-2zM78 138h0v2h-0zM150 138h2v0h-2zM150 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="114" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">LangGraph</text>
+</g><g>
+  <polygon points="160,120 212,120 212,122 214,122 214,138 212,138 212,140 160,140 160,138 158,138 158,122 160,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M160 120h52v2h-52zM160 138h52v2h-52zM158 122h2v16h-2zM212 122h2v16h-2zM158 122h2v0h-2zM160 120h0v2h-0zM212 122h2v0h-2zM212 120h0v2h-0zM158 138h2v0h-2zM160 138h0v2h-0zM212 138h2v0h-2zM212 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="186" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">Agents</text>
+</g><g>
+  <polygon points="222,120 256,120 256,122 258,122 258,138 256,138 256,140 222,140 222,138 220,138 220,122 222,122" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M222 120h34v2h-34zM222 138h34v2h-34zM220 122h2v16h-2zM256 122h2v16h-2zM220 122h2v0h-2zM222 120h0v2h-0zM256 122h2v0h-2zM256 120h0v2h-0zM220 138h2v0h-2zM222 138h0v2h-0zM256 138h2v0h-2zM256 138h0v2h-0z" fill="#4D463B" shape-rendering="crispEdges"/>
+  <text x="239" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#000000">WIP</text>
+</g>
+  <path d="M411 125h2v2h-2zM413 127h2v2h-2zM415 129h2v2h-2zM413 131h2v2h-2zM411 133h2v2h-2zM418 125h2v2h-2zM420 127h2v2h-2zM422 129h2v2h-2zM420 131h2v2h-2zM418 133h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+</svg>

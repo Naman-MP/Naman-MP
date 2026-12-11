@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 156" width="440" height="156" role="img" aria-labelledby="card-04-invento-title">
+  <title id="card-04-invento-title">Invento Voice — SYS-04 · VOICE AI</title>
+  <defs>
+    <linearGradient id="focalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#2E2921"/>
+      <stop offset="100%" stop-color="#5E5443"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sprite-idle { animation: spriteStep 1.2s steps(2, end) infinite; }
+    .sparkle-a { animation: sparkleFlipA 1.2s steps(2, end) infinite; }
+    .sparkle-b { animation: sparkleFlipB 1.2s steps(2, end) infinite; }
+    @keyframes spriteStep {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes sparkleFlipA {
+      0% { opacity: 0.95; }
+      50% { opacity: 0.15; }
+      100% { opacity: 0.95; }
+    }
+    @keyframes sparkleFlipB {
+      0% { opacity: 0.15; }
+      50% { opacity: 0.95; }
+      100% { opacity: 0.15; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    </style>
+
+  <!-- Full-bleed opaque plate for GitHub Light / Dark Default / Dark Dimmed safety -->
+  <rect width="440" height="156" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <polygon points="8,4 432,4 432,8 436,8 436,148 432,148 432,152 8,152 8,148 4,148 4,8 8,8" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M8 4h424v2h-424zM8 150h424v2h-424zM4 8h2v140h-2zM434 8h2v140h-2zM6 6h2v2h-2zM6 6h2v2h-2zM432 6h2v2h-2zM432 6h2v2h-2zM6 148h2v2h-2zM6 148h2v2h-2zM432 148h2v2h-2zM432 148h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+  <path d="M12 8h416v2h-416zM12 146h416v2h-416zM8 12h2v132h-2zM430 12h2v132h-2zM10 10h2v2h-2zM428 10h2v2h-2zM10 144h2v2h-2zM428 144h2v2h-2z" fill="#B5A78C" shape-rendering="crispEdges"/>
+
+  <!-- Top Cartridge Header -->
+  <g>
+    <rect x="10" y="10" width="420" height="20" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    <rect x="10" y="30" width="420" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <path d="M20 17h2v2h-2zM18 19h6v2h-6zM20 21h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="30" y="24" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.0" font-weight="700" fill="#24211C">SYS-04 · VOICE AI</text>
+    <rect x="330" y="15" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/><rect x="330" y="19" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/><rect x="330" y="23" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <text x="422" y="24" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="700" fill="#4D463B">[ VOICE ]</text>
+  </g>
+
+  <!-- 8-Bit Sprite Chamber -->
+  <g>
+    <polygon points="16,38 72,38 72,40 74,40 74,104 72,104 72,106 16,106 16,104 14,104 14,40 16,40" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M16 38h56v2h-56zM16 104h56v2h-56zM14 40h2v64h-2zM72 40h2v64h-2zM14 40h2v0h-2zM16 38h0v2h-0zM72 40h2v0h-2zM72 38h0v2h-0zM14 104h2v0h-2zM16 104h0v2h-0zM72 104h2v0h-2zM72 104h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <rect x="26" y="98" width="36" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sparkle-a"><path d="M20 43h1v1h-1zM19 44h3v1h-3zM20 45h1v1h-1z" fill="#000000" shape-rendering="crispEdges"/></g>
+    <g class="sparkle-b"><path d="M67 91h1v1h-1zM66 92h3v1h-3zM67 93h1v1h-1z" fill="#4D463B" shape-rendering="crispEdges"/></g>
+    <g class="sprite-idle">
+      <path d="M35 47h18v3h-18zM32 50h3v3h-3zM53 50h3v3h-3zM26 53h3v3h-3zM32 53h3v3h-3zM53 53h3v3h-3zM59 53h3v3h-3zM23 56h3v3h-3zM32 56h3v3h-3zM38 56h12v3h-12zM53 56h3v3h-3zM62 56h3v3h-3zM20 59h3v3h-3zM26 59h3v3h-3zM32 59h3v3h-3zM53 59h3v3h-3zM59 59h3v3h-3zM65 59h3v3h-3zM20 62h3v3h-3zM26 62h3v3h-3zM32 62h3v3h-3zM38 62h12v3h-12zM53 62h3v3h-3zM59 62h3v3h-3zM65 62h3v3h-3zM20 65h3v3h-3zM26 65h3v3h-3zM32 65h3v3h-3zM53 65h3v3h-3zM59 65h3v3h-3zM65 65h3v3h-3zM23 68h3v3h-3zM29 68h6v3h-6zM53 68h6v3h-6zM62 68h3v3h-3zM26 71h3v3h-3zM32 71h3v3h-3zM38 71h12v3h-12zM53 71h3v3h-3zM59 71h3v3h-3zM32 74h3v3h-3zM53 74h3v3h-3zM35 77h18v3h-18zM41 80h6v3h-6zM41 83h6v3h-6zM35 86h18v3h-18zM32 89h3v3h-3zM53 89h3v3h-3zM32 92h24v3h-24z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M35 50h18v3h-18zM35 53h3v3h-3zM50 53h3v3h-3zM35 56h3v3h-3zM50 56h3v3h-3zM35 59h3v3h-3zM50 59h3v3h-3zM35 62h3v3h-3zM50 62h3v3h-3zM35 65h3v3h-3zM50 65h3v3h-3z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M38 53h12v3h-12zM38 59h12v3h-12zM38 65h12v3h-12z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+      <path d="M35 68h18v3h-18zM35 89h18v3h-18z" fill="#24211C" shape-rendering="crispEdges"/>
+    </g>
+  </g>
+
+  <!-- Project Title & Engineering Mechanism -->
+  <text x="86" y="55" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.2" font-weight="700" fill="#000000">Invento Voice</text>
+  <text x="86" y="76" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">Voice-first inventory assistant letting</text>
+  <text x="86" y="93" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">small shops manage stock naturally.</text>
+
+
+  <!-- Bottom Tech Stack Pills -->
+  <rect x="14" y="112" width="412" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <g>
+  <polygon points="16,120 62,120 62,122 64,122 64,138 62,138 62,140 16,140 16,138 14,138 14,122 16,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M16 120h46v2h-46zM16 138h46v2h-46zM14 122h2v16h-2zM62 122h2v16h-2zM14 122h2v0h-2zM16 120h0v2h-0zM62 122h2v0h-2zM62 120h0v2h-0zM14 138h2v0h-2zM16 138h0v2h-0zM62 138h2v0h-2zM62 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="39" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">React</text>
+</g><g>
+  <polygon points="72,120 130,120 130,122 132,122 132,138 130,138 130,140 72,140 72,138 70,138 70,122 72,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M72 120h58v2h-58zM72 138h58v2h-58zM70 122h2v16h-2zM130 122h2v16h-2zM70 122h2v0h-2zM72 120h0v2h-0zM130 122h2v0h-2zM130 120h0v2h-0zM70 138h2v0h-2zM72 138h0v2h-0zM130 138h2v0h-2zM130 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="101" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">FastAPI</text>
+</g><g>
+  <polygon points="140,120 192,120 192,122 194,122 194,138 192,138 192,140 140,140 140,138 138,138 138,122 140,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M140 120h52v2h-52zM140 138h52v2h-52zM138 122h2v16h-2zM192 122h2v16h-2zM138 122h2v0h-2zM140 120h0v2h-0zM192 122h2v0h-2zM192 120h0v2h-0zM138 138h2v0h-2zM140 138h0v2h-0zM192 138h2v0h-2zM192 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="166" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">Gemini</text>
+</g><g>
+  <polygon points="202,120 268,120 268,122 270,122 270,138 268,138 268,140 202,140 202,138 200,138 200,122 202,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M202 120h66v2h-66zM202 138h66v2h-66zM200 122h2v16h-2zM268 122h2v16h-2zM200 122h2v0h-2zM202 120h0v2h-0zM268 122h2v0h-2zM268 120h0v2h-0zM200 138h2v0h-2zM202 138h0v2h-0zM268 138h2v0h-2zM268 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="235" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">Postgres</text>
+</g>
+  <path d="M411 125h2v2h-2zM413 127h2v2h-2zM415 129h2v2h-2zM413 131h2v2h-2zM411 133h2v2h-2zM418 125h2v2h-2zM420 127h2v2h-2zM422 129h2v2h-2zM420 131h2v2h-2zM418 133h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+</svg>

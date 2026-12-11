@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="schematic-title">
+  <title id="schematic-title">8-Bit Hardware-to-Agent Bus Schematic: Digital Mind to Physical Body (ROS 2, FastAPI, LangGraph)</title>
+  <defs>
+    <linearGradient id="focalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#2E2921"/>
+      <stop offset="100%" stop-color="#5E5443"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="6" y="6" width="2" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    </pattern>
+    <clipPath id="node2HeaderClip">
+      <rect x="331" y="62" width="238" height="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sprite-bob-a { animation: spriteBob 1.6s steps(2, end) infinite; }
+    .sprite-bob-b { animation: spriteBob 1.6s steps(2, end) -0.5s infinite; }
+    .sprite-bob-c { animation: spriteBob 1.6s steps(2, end) -1.0s infinite; }
+    .sheen-sweep { animation: sheenSlide 4.2s linear infinite; }
+    .pkt-af-1 { animation: pktAFwd 2.2s step-end infinite; }
+    .pkt-af-2 { animation: pktAFwd 2.2s step-end -1.1s infinite; }
+    .pkt-bf-1 { animation: pktBFwd 2.2s step-end -0.45s infinite; }
+    .pkt-bf-2 { animation: pktBFwd 2.2s step-end -1.55s infinite; }
+    .pkt-br-1 { animation: pktBRev 2.2s step-end infinite; }
+    .pkt-br-2 { animation: pktBRev 2.2s step-end -1.1s infinite; }
+    .pkt-ar-1 { animation: pktARev 2.2s step-end -0.45s infinite; }
+    .pkt-ar-2 { animation: pktARev 2.2s step-end -1.55s infinite; }
+    @keyframes spriteBob {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes sheenSlide {
+      0% { transform: translateX(-110px); opacity: 0.0; }
+      18% { opacity: 0.28; }
+      82% { opacity: 0.28; }
+      100% { transform: translateX(270px); opacity: 0.0; }
+    }
+    @keyframes pktAFwd {
+  0.0% { transform: translate(-24px, 8px); opacity: 0; }
+  6.67% { transform: translate(-20px, 8px); opacity: 1; }
+  13.33% { transform: translate(-16px, 8px); opacity: 1; }
+  20.0% { transform: translate(-12px, 8px); opacity: 1; }
+  26.67% { transform: translate(-8px, 8px); opacity: 1; }
+  33.33% { transform: translate(-4px, 8px); opacity: 1; }
+  40.0% { transform: translate(0px, 8px); opacity: 1; }
+  46.67% { transform: translate(0px, 4px); opacity: 1; }
+  53.33% { transform: translate(0px, 0px); opacity: 1; }
+  60.0% { transform: translate(4px, 0px); opacity: 1; }
+  66.67% { transform: translate(8px, 0px); opacity: 1; }
+  73.33% { transform: translate(12px, 0px); opacity: 1; }
+  80.0% { transform: translate(16px, 0px); opacity: 1; }
+  86.67% { transform: translate(20px, 0px); opacity: 1; }
+  93.33% { transform: translate(24px, 0px); opacity: 1; }
+  100.0% { transform: translate(28px, 0px); opacity: 0; }
+}
+    @keyframes pktBFwd {
+  0.0% { transform: translate(-28px, -8px); opacity: 0; }
+  6.67% { transform: translate(-24px, -8px); opacity: 1; }
+  13.33% { transform: translate(-20px, -8px); opacity: 1; }
+  20.0% { transform: translate(-16px, -8px); opacity: 1; }
+  26.67% { transform: translate(-12px, -8px); opacity: 1; }
+  33.33% { transform: translate(-8px, -8px); opacity: 1; }
+  40.0% { transform: translate(-4px, -8px); opacity: 1; }
+  46.67% { transform: translate(0px, -8px); opacity: 1; }
+  53.33% { transform: translate(0px, -4px); opacity: 1; }
+  60.0% { transform: translate(0px, 0px); opacity: 1; }
+  66.67% { transform: translate(4px, 0px); opacity: 1; }
+  73.33% { transform: translate(8px, 0px); opacity: 1; }
+  80.0% { transform: translate(12px, 0px); opacity: 1; }
+  86.67% { transform: translate(16px, 0px); opacity: 1; }
+  93.33% { transform: translate(20px, 0px); opacity: 1; }
+  100.0% { transform: translate(24px, 0px); opacity: 0; }
+}
+    @keyframes pktBRev {
+  0.0% { transform: translate(24px, -8px); opacity: 0; }
+  6.67% { transform: translate(20px, -8px); opacity: 1; }
+  13.33% { transform: translate(16px, -8px); opacity: 1; }
+  20.0% { transform: translate(12px, -8px); opacity: 1; }
+  26.67% { transform: translate(8px, -8px); opacity: 1; }
+  33.33% { transform: translate(4px, -8px); opacity: 1; }
+  40.0% { transform: translate(0px, -8px); opacity: 1; }
+  46.67% { transform: translate(0px, -4px); opacity: 1; }
+  53.33% { transform: translate(0px, 0px); opacity: 1; }
+  60.0% { transform: translate(-4px, 0px); opacity: 1; }
+  66.67% { transform: translate(-8px, 0px); opacity: 1; }
+  73.33% { transform: translate(-12px, 0px); opacity: 1; }
+  80.0% { transform: translate(-16px, 0px); opacity: 1; }
+  86.67% { transform: translate(-20px, 0px); opacity: 1; }
+  93.33% { transform: translate(-24px, 0px); opacity: 1; }
+  100.0% { transform: translate(-28px, 0px); opacity: 0; }
+}
+    @keyframes pktARev {
+  0.0% { transform: translate(28px, 8px); opacity: 0; }
+  6.67% { transform: translate(24px, 8px); opacity: 1; }
+  13.33% { transform: translate(20px, 8px); opacity: 1; }
+  20.0% { transform: translate(16px, 8px); opacity: 1; }
+  26.67% { transform: translate(12px, 8px); opacity: 1; }
+  33.33% { transform: translate(8px, 8px); opacity: 1; }
+  40.0% { transform: translate(4px, 8px); opacity: 1; }
+  46.67% { transform: translate(0px, 8px); opacity: 1; }
+  53.33% { transform: translate(0px, 4px); opacity: 1; }
+  60.0% { transform: translate(0px, 0px); opacity: 1; }
+  66.67% { transform: translate(-4px, 0px); opacity: 1; }
+  73.33% { transform: translate(-8px, 0px); opacity: 1; }
+  80.0% { transform: translate(-12px, 0px); opacity: 1; }
+  86.67% { transform: translate(-16px, 0px); opacity: 1; }
+  93.33% { transform: translate(-20px, 0px); opacity: 1; }
+  100.0% { transform: translate(-24px, 0px); opacity: 0; }
+}
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    </style>
+
+  <!-- Full-bleed opaque plate for GitHub Light / Dark Default / Dark Dimmed safety -->
+  <rect width="900" height="250" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <polygon points="8,4 892,4 892,8 896,8 896,242 892,242 892,246 8,246 8,242 4,242 4,8 8,8" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M8 4h884v2h-884zM8 244h884v2h-884zM4 8h2v234h-2zM894 8h2v234h-2zM6 6h2v2h-2zM6 6h2v2h-2zM892 6h2v2h-2zM892 6h2v2h-2zM6 242h2v2h-2zM6 242h2v2h-2zM892 242h2v2h-2zM892 242h2v2h-2z" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M12 8h876v2h-876zM12 240h876v2h-876zM8 12h2v226h-2zM890 12h2v226h-2zM10 10h2v2h-2zM888 10h2v2h-2zM10 238h2v2h-2zM888 238h2v2h-2z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <rect x="14" y="50" width="872" height="156" fill="url(#dotGrid)" shape-rendering="crispEdges"/>
+
+  <!-- Top Header Strip -->
+  <polygon points="20,15 214,15 214,17 216,17 216,35 214,35 214,37 20,37 20,35 18,35 18,17 20,17" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M20 15h194v2h-194zM20 35h194v2h-194zM18 17h2v18h-2zM214 17h2v18h-2zM18 17h2v0h-2zM20 15h0v2h-0zM214 17h2v0h-2zM214 15h0v2h-0zM18 35h2v0h-2zM20 35h0v2h-0zM214 35h2v0h-2zM214 35h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="117" y="29" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" fill="#24211C">rqt_graph x LangGraph</text>
+
+  <path d="M283 19h8v2h-8zM283 21h2v2h-2zM291 21h2v2h-2zM283 23h2v2h-2zM291 23h2v2h-2zM283 25h2v2h-2zM291 25h2v2h-2zM283 27h2v2h-2zM291 27h2v2h-2zM283 29h2v2h-2zM291 29h2v2h-2zM283 31h8v2h-8zM295 19h10v2h-10zM299 21h2v2h-2zM299 23h2v2h-2zM299 25h2v2h-2zM299 27h2v2h-2zM299 29h2v2h-2zM295 31h10v2h-10zM309 19h8v2h-8zM307 21h2v2h-2zM307 23h2v2h-2zM307 25h2v2h-2zM311 25h6v2h-6zM307 27h2v2h-2zM315 27h2v2h-2zM307 29h2v2h-2zM315 29h2v2h-2zM309 31h6v2h-6zM319 19h10v2h-10zM323 21h2v2h-2zM323 23h2v2h-2zM323 25h2v2h-2zM323 27h2v2h-2zM323 29h2v2h-2zM319 31h10v2h-10zM331 19h10v2h-10zM335 21h2v2h-2zM335 23h2v2h-2zM335 25h2v2h-2zM335 27h2v2h-2zM335 29h2v2h-2zM335 31h2v2h-2zM345 19h6v2h-6zM343 21h2v2h-2zM351 21h2v2h-2zM343 23h2v2h-2zM351 23h2v2h-2zM343 25h10v2h-10zM343 27h2v2h-2zM351 27h2v2h-2zM343 29h2v2h-2zM351 29h2v2h-2zM343 31h2v2h-2zM351 31h2v2h-2zM355 19h2v2h-2zM355 21h2v2h-2zM355 23h2v2h-2zM355 25h2v2h-2zM355 27h2v2h-2zM355 29h2v2h-2zM355 31h10v2h-10zM373 19h2v2h-2zM381 19h2v2h-2zM373 21h4v2h-4zM379 21h4v2h-4zM373 23h2v2h-2zM377 23h2v2h-2zM381 23h2v2h-2zM373 25h2v2h-2zM377 25h2v2h-2zM381 25h2v2h-2zM373 27h2v2h-2zM381 27h2v2h-2zM373 29h2v2h-2zM381 29h2v2h-2zM373 31h2v2h-2zM381 31h2v2h-2zM385 19h10v2h-10zM389 21h2v2h-2zM389 23h2v2h-2zM389 25h2v2h-2zM389 27h2v2h-2zM389 29h2v2h-2zM385 31h10v2h-10zM397 19h2v2h-2zM405 19h2v2h-2zM397 21h4v2h-4zM405 21h2v2h-2zM397 23h2v2h-2zM401 23h2v2h-2zM405 23h2v2h-2zM397 25h2v2h-2zM403 25h4v2h-4zM397 27h2v2h-2zM405 27h2v2h-2zM397 29h2v2h-2zM405 29h2v2h-2zM397 31h2v2h-2zM405 31h2v2h-2zM409 19h8v2h-8zM409 21h2v2h-2zM417 21h2v2h-2zM409 23h2v2h-2zM417 23h2v2h-2zM409 25h2v2h-2zM417 25h2v2h-2zM409 27h2v2h-2zM417 27h2v2h-2zM409 29h2v2h-2zM417 29h2v2h-2zM409 31h8v2h-8zM433 19h2v2h-2zM431 21h2v2h-2zM429 23h2v2h-2zM427 25h2v2h-2zM429 27h2v2h-2zM431 29h2v2h-2zM433 31h2v2h-2zM439 25h10v2h-10zM453 19h2v2h-2zM455 21h2v2h-2zM457 23h2v2h-2zM459 25h2v2h-2zM457 27h2v2h-2zM455 29h2v2h-2zM453 31h2v2h-2zM469 19h8v2h-8zM469 21h2v2h-2zM477 21h2v2h-2zM469 23h2v2h-2zM477 23h2v2h-2zM469 25h8v2h-8zM469 27h2v2h-2zM469 29h2v2h-2zM469 31h2v2h-2zM481 19h2v2h-2zM489 19h2v2h-2zM481 21h2v2h-2zM489 21h2v2h-2zM481 23h2v2h-2zM489 23h2v2h-2zM481 25h10v2h-10zM481 27h2v2h-2zM489 27h2v2h-2zM481 29h2v2h-2zM489 29h2v2h-2zM481 31h2v2h-2zM489 31h2v2h-2zM493 19h2v2h-2zM501 19h2v2h-2zM493 21h2v2h-2zM501 21h2v2h-2zM495 23h2v2h-2zM499 23h2v2h-2zM497 25h2v2h-2zM497 27h2v2h-2zM497 29h2v2h-2zM497 31h2v2h-2zM507 19h8v2h-8zM505 21h2v2h-2zM505 23h2v2h-2zM507 25h6v2h-6zM513 27h2v2h-2zM513 29h2v2h-2zM505 31h8v2h-8zM517 19h10v2h-10zM521 21h2v2h-2zM521 23h2v2h-2zM521 25h2v2h-2zM521 27h2v2h-2zM521 29h2v2h-2zM517 31h10v2h-10zM531 19h8v2h-8zM529 21h2v2h-2zM529 23h2v2h-2zM529 25h2v2h-2zM529 27h2v2h-2zM529 29h2v2h-2zM531 31h8v2h-8zM543 19h6v2h-6zM541 21h2v2h-2zM549 21h2v2h-2zM541 23h2v2h-2zM549 23h2v2h-2zM541 25h10v2h-10zM541 27h2v2h-2zM549 27h2v2h-2zM541 29h2v2h-2zM549 29h2v2h-2zM541 31h2v2h-2zM549 31h2v2h-2zM553 19h2v2h-2zM553 21h2v2h-2zM553 23h2v2h-2zM553 25h2v2h-2zM553 27h2v2h-2zM553 29h2v2h-2zM553 31h10v2h-10zM571 19h8v2h-8zM571 21h2v2h-2zM579 21h2v2h-2zM571 23h2v2h-2zM579 23h2v2h-2zM571 25h8v2h-8zM571 27h2v2h-2zM579 27h2v2h-2zM571 29h2v2h-2zM579 29h2v2h-2zM571 31h8v2h-8zM585 19h6v2h-6zM583 21h2v2h-2zM591 21h2v2h-2zM583 23h2v2h-2zM591 23h2v2h-2zM583 25h2v2h-2zM591 25h2v2h-2zM583 27h2v2h-2zM591 27h2v2h-2zM583 29h2v2h-2zM591 29h2v2h-2zM585 31h6v2h-6zM595 19h8v2h-8zM595 21h2v2h-2zM603 21h2v2h-2zM595 23h2v2h-2zM603 23h2v2h-2zM595 25h2v2h-2zM603 25h2v2h-2zM595 27h2v2h-2zM603 27h2v2h-2zM595 29h2v2h-2zM603 29h2v2h-2zM595 31h8v2h-8zM607 19h2v2h-2zM615 19h2v2h-2zM607 21h2v2h-2zM615 21h2v2h-2zM609 23h2v2h-2zM613 23h2v2h-2zM611 25h2v2h-2zM611 27h2v2h-2zM611 29h2v2h-2zM611 31h2v2h-2z" fill="url(#focalGrad)" shape-rendering="crispEdges"/>
+
+  <polygon points="736,15 880,15 880,17 882,17 882,35 880,35 880,37 736,37 736,35 734,35 734,17 736,17" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M736 15h144v2h-144zM736 35h144v2h-144zM734 17h2v18h-2zM880 17h2v18h-2zM734 17h2v0h-2zM736 15h0v2h-0zM880 17h2v0h-2zM880 15h0v2h-0zM734 35h2v0h-2zM736 35h0v2h-0zM880 35h2v0h-2zM880 35h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <path d="M746 23h2v2h-2zM744 25h6v2h-6zM746 27h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+  <text x="758" y="29" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.6" font-weight="700" fill="#4D463B">HW-AGENT BUS</text>
+  <rect x="10" y="44" width="880" height="2" fill="#B5A78C" shape-rendering="crispEdges"/><rect x="14" y="46" width="872" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/>
+
+  <!-- Orthogonal 90-degree Stepped PCB Traces -->
+  <g>
+    <!-- Channel A Upper Forward Trace (Node 01 -> Node 02) -->
+    <path d="M270 105 H295 V97 H320" fill="none" stroke="#B5A78C" stroke-width="4" shape-rendering="crispEdges"/>
+    <path d="M270 105 H295 V97 H320" fill="none" stroke="#4D463B" stroke-width="2" shape-rendering="crispEdges"/>
+    <rect x="292" y="102" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="294" y="104" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <rect x="292" y="94" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="294" y="96" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M315 92h2v10h-2zM317 94h2v6h-2zM319 96h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="296" y="85" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" font-weight="700" fill="#4D463B">/SENSE</text>
+
+    <!-- Channel B Upper Forward Trace (Node 02 -> Node 03) -->
+    <path d="M578 97 H607 V105 H628" fill="none" stroke="#B5A78C" stroke-width="4" shape-rendering="crispEdges"/>
+    <path d="M578 97 H607 V105 H628" fill="none" stroke="#4D463B" stroke-width="2" shape-rendering="crispEdges"/>
+    <rect x="604" y="94" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="606" y="96" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <rect x="604" y="102" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="606" y="104" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M622 100h2v10h-2zM624 102h2v6h-2zM626 104h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="603" y="85" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" font-weight="700" fill="#4D463B">/STATE</text>
+
+    <!-- Channel B Lower Return Trace (Node 03 -> Node 02) -->
+    <path d="M630 155 H607 V163 H580" fill="none" stroke="#B5A78C" stroke-width="4" shape-rendering="crispEdges"/>
+    <path d="M630 155 H607 V163 H580" fill="none" stroke="#4D463B" stroke-width="2" shape-rendering="crispEdges"/>
+    <rect x="604" y="152" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="606" y="154" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <rect x="604" y="160" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="606" y="162" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M579 162h2v2h-2zM581 160h2v6h-2zM583 158h2v10h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="603" y="179" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" font-weight="700" fill="#4D463B">/PLAN</text>
+
+    <!-- Channel A Lower Return Trace (Node 02 -> Node 01) -->
+    <path d="M322 163 H295 V155 H272" fill="none" stroke="#B5A78C" stroke-width="4" shape-rendering="crispEdges"/>
+    <path d="M322 163 H295 V155 H272" fill="none" stroke="#4D463B" stroke-width="2" shape-rendering="crispEdges"/>
+    <rect x="292" y="160" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="294" y="162" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <rect x="292" y="152" width="6" height="6" fill="#4D463B" shape-rendering="crispEdges"/><rect x="294" y="154" width="2" height="2" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M272 154h2v2h-2zM274 152h2v6h-2zM276 150h2v10h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="296" y="179" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" font-weight="700" fill="#4D463B">/ACT</text>
+
+    <!-- Subtle decorative bus rail ruler ticks between channels -->
+    <rect x="284" y="128" width="24" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    <rect x="592" y="128" width="24" height="2" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  </g>
+
+  <!-- Three Pixel-Framed Architectural Modules -->
+  <g>
+    <polygon points="22,60 264,60 264,64 268,64 268,194 264,194 264,198 22,198 22,194 18,194 18,64 22,64" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M22 60h242v2h-242zM22 196h242v2h-242zM18 64h2v130h-2zM266 64h2v130h-2zM20 62h2v2h-2zM20 62h2v2h-2zM264 62h2v2h-2zM264 62h2v2h-2zM20 194h2v2h-2zM20 194h2v2h-2zM264 194h2v2h-2zM264 194h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <rect x="22" y="64" width="242" height="22" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="22" y="86" width="242" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <path d="M32 72h2v2h-2zM30 74h6v2h-6zM32 76h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="42" y="79" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="700" fill="#000000">NODE 01 · PHYSICAL LAYER</text>
+    <polygon points="32,94 72,94 72,96 74,96 74,136 72,136 72,138 32,138 32,136 30,136 30,96 32,96" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M32 94h40v2h-40zM32 136h40v2h-40zM30 96h2v40h-2zM72 96h2v40h-2zM30 96h2v0h-2zM32 94h0v2h-0zM72 96h2v0h-2zM72 94h0v2h-0zM30 136h2v0h-2zM32 136h0v2h-0zM72 136h2v0h-2zM72 136h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sprite-bob-a">
+      <path d="M50 100h4v2h-4zM50 102h4v2h-4zM48 104h8v2h-8zM42 106h20v2h-20zM40 108h2v2h-2zM62 108h2v2h-2zM40 110h2v2h-2zM62 110h2v2h-2zM40 112h2v2h-2zM46 112h4v2h-4zM54 112h4v2h-4zM62 112h2v2h-2zM40 114h2v2h-2zM62 114h2v2h-2zM40 116h2v2h-2zM62 116h2v2h-2zM40 118h4v2h-4zM60 118h4v2h-4zM40 120h4v2h-4zM48 120h8v2h-8zM60 120h4v2h-4zM38 122h6v2h-6zM60 122h6v2h-6zM38 124h4v2h-4zM44 124h2v2h-2zM58 124h2v2h-2zM62 124h4v2h-4zM38 126h4v2h-4zM44 126h2v2h-2zM58 126h2v2h-2zM62 126h4v2h-4zM40 128h4v2h-4zM60 128h4v2h-4z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M42 108h18v2h-18zM42 110h2v2h-2zM60 110h2v2h-2zM42 112h2v2h-2zM60 112h2v2h-2zM42 114h2v2h-2zM60 114h2v2h-2zM44 118h16v2h-16zM44 120h2v2h-2zM58 120h2v2h-2zM44 122h2v2h-2zM58 122h2v2h-2zM46 124h12v2h-12z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M60 108h2v2h-2zM42 116h20v2h-20zM46 126h12v2h-12z" fill="#24211C" shape-rendering="crispEdges"/>
+      <path d="M44 110h16v2h-16zM44 112h2v2h-2zM50 112h4v2h-4zM58 112h2v2h-2zM44 114h16v2h-16zM42 124h2v2h-2zM60 124h2v2h-2zM42 126h2v2h-2zM60 126h2v2h-2z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+      <path d="M38 118h2v2h-2zM64 118h2v2h-2zM46 120h2v2h-2zM56 120h2v2h-2zM46 122h12v2h-12z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    </g>
+    <text x="84" y="111" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#000000">SENSORS &amp; ACTUATORS</text>
+    <text x="84" y="127" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#4D463B">EDGE HARDWARE RUNTIME</text>
+    <rect x="30" y="146" width="226" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <text x="30" y="164" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.6" font-weight="700" fill="#000000">ROS 2 · ESP32 · Arduino</text>
+    <text x="30" y="180" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" fill="#24211C">URDF · RViz · NFC · IR · Sensors</text>
+    <rect x="268" y="102" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/><rect x="268" y="152" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <polygon points="329,56 571,56 571,60 575,60 575,198 571,198 571,202 329,202 329,198 325,198 325,60 329,60" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M329 56h242v2h-242zM329 200h242v2h-242zM325 60h2v138h-2zM573 60h2v138h-2zM327 58h2v2h-2zM327 58h2v2h-2zM571 58h2v2h-2zM571 58h2v2h-2zM327 198h2v2h-2zM327 198h2v2h-2zM571 198h2v2h-2zM571 198h2v2h-2z" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M333 60h234v2h-234zM333 196h234v2h-234zM329 64h2v130h-2zM569 64h2v130h-2zM331 62h2v2h-2zM567 62h2v2h-2zM331 194h2v2h-2zM567 194h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+    <rect x="331" y="62" width="238" height="22" fill="url(#focalGrad)" shape-rendering="crispEdges"/><g clip-path="url(#node2HeaderClip)"><polygon class="sheen-sweep" points="331,62 367,62 351,84 315,84" fill="#F5EFE0" opacity="0.0"/></g><rect x="331" y="84" width="238" height="2" fill="#4D463B" shape-rendering="crispEdges"/>
+    <path d="M341 70h2v2h-2zM339 72h6v2h-6zM341 74h2v2h-2z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <text x="351" y="77" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="700" fill="#F5EFE0">NODE 02 · BACKEND BUS</text>
+    <polygon points="339,94 379,94 379,96 381,96 381,136 379,136 379,138 339,138 339,136 337,136 337,96 339,96" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M339 94h40v2h-40zM339 136h40v2h-40zM337 96h2v40h-2zM379 96h2v40h-2zM337 96h2v0h-2zM339 94h0v2h-0zM379 96h2v0h-2zM379 94h0v2h-0zM337 136h2v0h-2zM339 136h0v2h-0zM379 136h2v0h-2zM379 136h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sprite-bob-b">
+      <path d="M345 100h18v2h-18zM345 102h2v2h-2zM361 102h2v2h-2zM367 102h4v2h-4zM345 104h2v2h-2zM353 104h4v2h-4zM361 104h2v2h-2zM365 104h2v2h-2zM371 104h2v2h-2zM345 106h2v2h-2zM361 106h2v2h-2zM365 106h2v2h-2zM369 106h4v2h-4zM345 108h2v2h-2zM361 108h6v2h-6zM369 108h6v2h-6zM345 110h2v2h-2zM353 110h2v2h-2zM361 110h4v2h-4zM373 110h2v2h-2zM345 112h2v2h-2zM361 112h4v2h-4zM373 112h2v2h-2zM345 114h2v2h-2zM361 114h6v2h-6zM369 114h6v2h-6zM345 116h2v2h-2zM351 116h4v2h-4zM361 116h2v2h-2zM365 116h2v2h-2zM369 116h4v2h-4zM345 118h2v2h-2zM361 118h2v2h-2zM365 118h2v2h-2zM371 118h2v2h-2zM345 120h2v2h-2zM361 120h2v2h-2zM367 120h4v2h-4zM345 122h2v2h-2zM361 122h2v2h-2zM345 124h2v2h-2zM361 124h2v2h-2zM345 126h18v2h-18zM347 128h4v2h-4zM357 128h4v2h-4z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M347 102h14v2h-14zM347 104h2v2h-2zM367 106h2v2h-2zM347 108h14v2h-14zM367 108h2v2h-2zM347 110h2v2h-2zM365 110h2v2h-2zM371 110h2v2h-2zM365 112h2v2h-2zM371 112h2v2h-2zM347 114h14v2h-14zM367 114h2v2h-2zM347 116h2v2h-2zM367 116h2v2h-2zM347 120h14v2h-14zM347 122h2v2h-2zM359 122h2v2h-2zM347 124h14v2h-14z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M349 104h4v2h-4zM357 104h4v2h-4zM349 110h4v2h-4zM355 110h6v2h-6zM367 110h4v2h-4zM367 112h4v2h-4zM349 116h2v2h-2zM355 116h6v2h-6z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+      <path d="M367 104h4v2h-4zM347 106h14v2h-14zM347 112h14v2h-14zM347 118h14v2h-14zM367 118h4v2h-4z" fill="#24211C" shape-rendering="crispEdges"/>
+      <path d="M349 122h10v2h-10z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    </g>
+    <text x="391" y="111" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#000000">API &amp; STATE BRIDGE</text>
+    <text x="391" y="127" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#4D463B">SERVICE &amp; DATA MESH</text>
+    <rect x="337" y="148" width="226" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <text x="337" y="166" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.6" font-weight="700" fill="#000000">FastAPI · Docker · PostgreSQL</text>
+    <text x="337" y="182" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" fill="#24211C">SQLite · Supabase · REST · Pytest</text>
+    <rect x="321" y="94" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/><rect x="321" y="160" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/><rect x="575" y="94" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/><rect x="575" y="160" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/>
+  </g>
+  <g>
+    <polygon points="636,60 878,60 878,64 882,64 882,194 878,194 878,198 636,198 636,194 632,194 632,64 636,64" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M636 60h242v2h-242zM636 196h242v2h-242zM632 64h2v130h-2zM880 64h2v130h-2zM634 62h2v2h-2zM634 62h2v2h-2zM878 62h2v2h-2zM878 62h2v2h-2zM634 194h2v2h-2zM634 194h2v2h-2zM878 194h2v2h-2zM878 194h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <rect x="636" y="64" width="242" height="22" fill="#DFD4BA" shape-rendering="crispEdges"/><rect x="636" y="86" width="242" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <path d="M646 72h2v2h-2zM644 74h6v2h-6zM646 76h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="656" y="79" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="700" fill="#000000">NODE 03 · AGENT CORE</text>
+    <polygon points="646,94 686,94 686,96 688,96 688,136 686,136 686,138 646,138 646,136 644,136 644,96 646,96" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M646 94h40v2h-40zM646 136h40v2h-40zM644 96h2v40h-2zM686 96h2v40h-2zM644 96h2v0h-2zM646 94h0v2h-0zM686 96h2v0h-2zM686 94h0v2h-0zM644 136h2v0h-2zM646 136h0v2h-0zM686 136h2v0h-2zM686 136h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sprite-bob-c">
+      <path d="M662 100h8v2h-8zM658 102h4v2h-4zM670 102h4v2h-4zM654 104h4v2h-4zM674 104h4v2h-4zM652 106h2v2h-2zM678 106h2v2h-2zM652 108h2v2h-2zM656 108h4v2h-4zM672 108h4v2h-4zM678 108h2v2h-2zM656 110h2v2h-2zM662 110h2v2h-2zM668 110h2v2h-2zM674 110h2v2h-2zM652 112h2v2h-2zM656 112h2v2h-2zM660 112h12v2h-12zM674 112h2v2h-2zM678 112h2v2h-2zM656 114h2v2h-2zM664 114h4v2h-4zM674 114h2v2h-2zM652 116h2v2h-2zM656 116h2v2h-2zM660 116h12v2h-12zM674 116h2v2h-2zM678 116h2v2h-2zM656 118h2v2h-2zM662 118h2v2h-2zM668 118h2v2h-2zM674 118h2v2h-2zM652 120h2v2h-2zM656 120h4v2h-4zM672 120h4v2h-4zM678 120h2v2h-2zM652 122h2v2h-2zM678 122h2v2h-2zM654 124h4v2h-4zM674 124h4v2h-4zM658 126h4v2h-4zM670 126h4v2h-4zM662 128h8v2h-8z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M662 102h8v2h-8zM658 104h16v2h-16zM654 106h24v2h-24zM654 108h2v2h-2zM676 108h2v2h-2zM654 110h2v2h-2zM676 110h2v2h-2zM654 112h2v2h-2zM676 112h2v2h-2zM654 114h2v2h-2zM676 114h2v2h-2zM654 116h2v2h-2zM676 116h2v2h-2zM654 118h2v2h-2zM676 118h2v2h-2zM654 120h2v2h-2zM676 120h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M660 108h12v2h-12zM658 110h4v2h-4zM664 110h4v2h-4zM670 110h4v2h-4zM658 112h2v2h-2zM672 112h2v2h-2zM658 114h6v2h-6zM668 114h6v2h-6zM658 116h2v2h-2zM672 116h2v2h-2zM658 118h4v2h-4zM664 118h4v2h-4zM670 118h4v2h-4zM660 120h12v2h-12z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+      <path d="M650 110h4v2h-4zM678 110h4v2h-4zM650 114h4v2h-4zM678 114h4v2h-4zM650 118h4v2h-4zM678 118h4v2h-4z" fill="#B5A78C" shape-rendering="crispEdges"/>
+      <path d="M654 122h24v2h-24zM658 124h16v2h-16zM662 126h8v2h-8z" fill="#24211C" shape-rendering="crispEdges"/>
+    </g>
+    <text x="698" y="111" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#000000">PLANNING &amp; MEMORY</text>
+    <text x="698" y="127" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#4D463B">AUTONOMOUS REASONING</text>
+    <rect x="644" y="146" width="226" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <text x="644" y="164" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.6" font-weight="700" fill="#000000">LangGraph · LangChain · Ollama</text>
+    <text x="644" y="180" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" fill="#24211C">RAG · ChromaDB · Memory · Evals</text>
+    <rect x="628" y="102" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/><rect x="628" y="152" width="4" height="6" fill="#24211C" shape-rendering="crispEdges"/>
+  </g>
+
+  <!-- Marching 4x4 Pixel Data Packets -->
+  <g>
+    <g class="pkt-af-1"><rect x="292" y="94" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="293" y="95" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-af-2"><rect x="292" y="94" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="293" y="95" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-bf-1"><rect x="604" y="102" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="605" y="103" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-bf-2"><rect x="604" y="102" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="605" y="103" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-br-1"><rect x="604" y="160" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="605" y="161" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-br-2"><rect x="604" y="160" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="605" y="161" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-ar-1"><rect x="292" y="152" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="293" y="153" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+    <g class="pkt-ar-2"><rect x="292" y="152" width="6" height="6" fill="#F5EFE0" shape-rendering="crispEdges"/><rect x="293" y="153" width="4" height="4" fill="url(#focalGrad)" shape-rendering="crispEdges"/></g>
+  </g>
+
+  <!-- Bottom Pixel Bus Legend -->
+  <g>
+    <polygon points="20,210 880,210 880,212 882,212 882,234 880,234 880,236 20,236 20,234 18,234 18,212 20,212" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M20 210h860v2h-860zM20 234h860v2h-860zM18 212h2v22h-2zM880 212h2v22h-2zM18 212h2v0h-2zM20 210h0v2h-0zM880 212h2v0h-2zM880 210h0v2h-0zM18 234h2v0h-2zM20 234h0v2h-0zM880 234h2v0h-2zM880 234h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <path d="M28 219h2v2h-2zM30 221h2v2h-2zM32 223h2v2h-2zM30 225h2v2h-2zM28 227h2v2h-2zM35 219h2v2h-2zM37 221h2v2h-2zM39 223h2v2h-2zM37 225h2v2h-2zM35 227h2v2h-2z" fill="url(#focalGrad)" shape-rendering="crispEdges"/>
+    <text x="48" y="227" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700" fill="#000000">TOPIC:</text>
+    <text x="96" y="227" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" fill="#24211C">/perception -&gt; /api_bridge -&gt; /agent_planner -&gt; /actuators</text>
+    <text x="868" y="227" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#4D463B">[ 2-WAY BUS ]</text>
+  </g>
+</svg>

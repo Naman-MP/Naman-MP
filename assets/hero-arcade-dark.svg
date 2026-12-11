@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Naman MP — AI Agents, ROS 2 Robotics, Backend Systems</title>
+  <desc id="hero-desc">8-bit retro arcade hero banner for Naman MP, B.Tech Applied AI student at Polaris School of Technology, Bengaluru (Class of 2030).</desc>
+  <defs>
+    <linearGradient id="focal-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="52%" stop-color="#EDE2C6"/>
+      <stop offset="100%" stop-color="#C4B392"/>
+    </linearGradient>
+    <linearGradient id="focal-grad-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="52%" stop-color="#EDE2C6"/>
+      <stop offset="100%" stop-color="#C4B392"/>
+    </linearGradient>
+    <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#FFFDF5" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FFFDF5" stop-opacity="0.62"/>
+      <stop offset="58%" stop-color="#FFFDF5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <defs>
+    <clipPath id="wordmark-clip">
+      <path d="M246 54h12v6h-12zM276 54h12v6h-12zM246 60h18v6h-18zM276 60h12v6h-12zM246 66h24v6h-24zM276 66h12v6h-12zM246 72h12v6h-12zM264 72h24v6h-24zM246 78h12v6h-12zM270 78h18v6h-18zM246 84h12v6h-12zM276 84h12v6h-12zM246 90h12v6h-12zM276 90h12v6h-12zM246 96h12v6h-12zM276 96h12v6h-12zM246 102h12v6h-12zM276 102h12v6h-12zM312 54h18v6h-18zM306 60h30v6h-30zM300 66h12v6h-12zM330 66h12v6h-12zM300 72h12v6h-12zM330 72h12v6h-12zM300 78h42v6h-42zM300 84h42v6h-42zM300 90h12v6h-12zM330 90h12v6h-12zM300 96h12v6h-12zM330 96h12v6h-12zM300 102h12v6h-12zM330 102h12v6h-12zM354 54h12v6h-12zM396 54h12v6h-12zM354 60h18v6h-18zM390 60h18v6h-18zM354 66h24v6h-24zM384 66h24v6h-24zM354 72h12v6h-12zM372 72h18v6h-18zM396 72h12v6h-12zM354 78h12v6h-12zM378 78h6v6h-6zM396 78h12v6h-12zM354 84h12v6h-12zM396 84h12v6h-12zM354 90h12v6h-12zM396 90h12v6h-12zM354 96h12v6h-12zM396 96h12v6h-12zM354 102h12v6h-12zM396 102h12v6h-12zM432 54h18v6h-18zM426 60h30v6h-30zM420 66h12v6h-12zM450 66h12v6h-12zM420 72h12v6h-12zM450 72h12v6h-12zM420 78h42v6h-42zM420 84h42v6h-42zM420 90h12v6h-12zM450 90h12v6h-12zM420 96h12v6h-12zM450 96h12v6h-12zM420 102h12v6h-12zM450 102h12v6h-12zM474 54h12v6h-12zM504 54h12v6h-12zM474 60h18v6h-18zM504 60h12v6h-12zM474 66h24v6h-24zM504 66h12v6h-12zM474 72h12v6h-12zM492 72h24v6h-24zM474 78h12v6h-12zM498 78h18v6h-18zM474 84h12v6h-12zM504 84h12v6h-12zM474 90h12v6h-12zM504 90h12v6h-12zM474 96h12v6h-12zM504 96h12v6h-12zM474 102h12v6h-12zM504 102h12v6h-12zM546 54h12v6h-12zM588 54h12v6h-12zM546 60h18v6h-18zM582 60h18v6h-18zM546 66h24v6h-24zM576 66h24v6h-24zM546 72h12v6h-12zM564 72h18v6h-18zM588 72h12v6h-12zM546 78h12v6h-12zM570 78h6v6h-6zM588 78h12v6h-12zM546 84h12v6h-12zM588 84h12v6h-12zM546 90h12v6h-12zM588 90h12v6h-12zM546 96h12v6h-12zM588 96h12v6h-12zM546 102h12v6h-12zM588 102h12v6h-12zM612 54h36v6h-36zM612 60h42v6h-42zM612 66h12v6h-12zM642 66h12v6h-12zM612 72h12v6h-12zM642 72h12v6h-12zM612 78h42v6h-42zM612 84h36v6h-36zM612 90h12v6h-12zM612 96h12v6h-12zM612 102h12v6h-12z" shape-rendering="crispEdges"/>
+    </clipPath>
+    <clipPath id="floor-clip">
+      <rect x="16" y="200" width="868" height="34"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .hud-txt {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #A69B87;
+    }
+    .ribbon-txt {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      fill: #F5EFE0;
+    }
+    .sub-txt {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      fill: #D8CCB2;
+    }
+    @keyframes sprite-bob-a {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes sprite-bob-b {
+      0%, 100% { transform: translateY(-4px); }
+      50% { transform: translateY(0px); }
+    }
+    @keyframes shadow-step {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 0.38; }
+    }
+    @keyframes star-twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.15; }
+    }
+    @keyframes horizon-scroll {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-48px); }
+    }
+    @keyframes shimmer-sweep {
+      0%, 62% { transform: translateX(-160px); opacity: 0; }
+      70% { opacity: 1; }
+      92% { transform: translateX(580px); opacity: 1; }
+      100% { transform: translateX(580px); opacity: 0; }
+    }
+    .bob-left { animation: sprite-bob-a 1.2s steps(2, end) infinite; }
+    .bob-right { animation: sprite-bob-b 1.2s steps(2, end) infinite; }
+    .shadow-a { animation: shadow-step 1.2s steps(2, end) infinite; }
+    .shadow-b { animation: shadow-step 1.2s steps(2, end) 0.6s infinite; }
+    .star-arms { animation: star-twinkle 2.2s steps(2, end) infinite; }
+    .floor-strip { animation: horizon-scroll 1.6s steps(12, end) infinite; }
+    .wm-shimmer { transform: translateX(-160px); opacity: 0; animation: shimmer-sweep 6.4s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Opaque Stepped Plate & Double Undertale RPG Border -->
+  <polygon points="4,0 896,0 896,4 900,4 900,246 896,246 896,250 4,250 4,246 0,246 0,4 4,4" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M4 0h892v4h-892zM4 246h892v4h-892zM0 4h4v242h-4zM896 4h4v242h-4zM4 4h4v4h-4zM892 4h4v4h-4zM4 242h4v4h-4zM892 242h4v4h-4z" fill="#3B362E" shape-rendering="crispEdges"/>
+  <rect x="16" y="16" width="868" height="184" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M46 56h4v4h-4zM206 44h4v4h-4zM222 114h4v4h-4zM674 44h4v4h-4zM694 112h4v4h-4zM848 56h4v4h-4zM170 148h4v4h-4zM728 146h4v4h-4zM318 42h4v4h-4zM582 42h4v4h-4zM450 38h4v4h-4z" fill="#1A1815" shape-rendering="crispEdges"/>
+  <path d="M24 24h4v4h-4zM872 24h4v4h-4zM24 192h4v4h-4zM872 192h4v4h-4z" fill="#3B362E" shape-rendering="crispEdges"/>
+
+  <!-- Top Arcade HUD Header -->
+  <text x="36" y="34" class="hud-txt">STAGE 01 // APPLIED AI &amp; ROBOTICS</text>
+  <text x="864" y="34" text-anchor="end" class="hud-txt">BLR · NODE /NAMAN_MP</text>
+
+  <!-- Twinkling 4-Point 8-Bit Pixel Stars -->
+  <g shape-rendering="crispEdges"><rect x="192" y="60" width="4" height="4" fill="#F5EFE0"/><path class="star-arms" style="animation-delay:0.00s" d="M192 56h4v4h-4zM192 64h4v4h-4zM188 60h4v4h-4zM196 60h4v4h-4z" fill="#A69B87"/></g>
+  <g shape-rendering="crispEdges"><rect x="704" y="60" width="4" height="4" fill="#F5EFE0"/><path class="star-arms" style="animation-delay:0.70s" d="M704 56h4v4h-4zM704 64h4v4h-4zM700 60h4v4h-4zM708 60h4v4h-4z" fill="#A69B87"/></g>
+  <g shape-rendering="crispEdges"><rect x="46" y="116" width="4" height="4" fill="#D8CCB2"/><path class="star-arms" style="animation-delay:1.30s" d="M46 112h4v4h-4zM46 120h4v4h-4zM42 116h4v4h-4zM50 116h4v4h-4z" fill="#3B362E"/></g>
+  <g shape-rendering="crispEdges"><rect x="850" y="116" width="4" height="4" fill="#D8CCB2"/><path class="star-arms" style="animation-delay:0.40s" d="M850 112h4v4h-4zM850 120h4v4h-4zM846 116h4v4h-4zM854 116h4v4h-4z" fill="#3B362E"/></g>
+  <g shape-rendering="crispEdges"><rect x="208" y="164" width="4" height="4" fill="#D8CCB2"/><path class="star-arms" style="animation-delay:1.00s" d="M208 160h4v4h-4zM208 168h4v4h-4zM204 164h4v4h-4zM212 164h4v4h-4z" fill="#3B362E"/></g>
+  <g shape-rendering="crispEdges"><rect x="688" y="164" width="4" height="4" fill="#D8CCB2"/><path class="star-arms" style="animation-delay:1.60s" d="M688 160h4v4h-4zM688 168h4v4h-4zM684 164h4v4h-4zM692 164h4v4h-4z" fill="#3B362E"/></g>
+
+  <!-- Left Sprite: Original 8-Bit Floating Autonomous Agent Bot -->
+  <path class="shadow-a" d="M82 162h56v4h-56zM90 160h40v8h-40z" fill="#1A1815" shape-rendering="crispEdges"/>
+  <g class="bob-left">
+    <path d="M98 74h4v4h-4zM118 74h4v4h-4zM98 142h4v4h-4zM118 142h4v4h-4z" fill="#5E5648" shape-rendering="crispEdges"/>
+    <path d="M102 78h4v4h-4zM114 78h4v4h-4zM90 82h40v4h-40zM86 86h4v4h-4zM130 86h4v4h-4zM82 90h4v4h-4zM134 90h4v4h-4zM82 94h4v4h-4zM134 94h4v4h-4zM82 98h4v4h-4zM134 98h4v4h-4zM82 102h4v4h-4zM134 102h4v4h-4zM82 106h4v4h-4zM134 106h4v4h-4zM82 110h4v4h-4zM134 110h4v4h-4zM86 114h4v4h-4zM130 114h4v4h-4zM90 118h40v4h-40zM78 122h8v4h-8zM94 122h4v4h-4zM122 122h4v4h-4zM134 122h8v4h-8zM78 126h4v4h-4zM94 126h4v4h-4zM122 126h4v4h-4zM138 126h4v4h-4zM78 130h8v4h-8zM94 130h4v4h-4zM122 130h4v4h-4zM134 130h8v4h-8zM94 134h32v4h-32zM98 138h8v4h-8zM114 138h8v4h-8z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M90 86h40v4h-40zM86 90h4v4h-4zM130 90h4v4h-4zM86 94h4v4h-4zM130 94h4v4h-4zM86 98h4v4h-4zM130 98h4v4h-4zM86 102h4v4h-4zM130 102h4v4h-4zM86 106h4v4h-4zM130 106h4v4h-4zM86 110h4v4h-4zM130 110h4v4h-4zM90 114h40v4h-40zM98 122h8v4h-8zM114 122h8v4h-8zM98 126h4v4h-4zM118 126h4v4h-4zM98 130h8v4h-8zM114 130h8v4h-8z" fill="#D8CCB2" shape-rendering="crispEdges"/>
+    <path d="M90 90h40v4h-40zM90 94h8v4h-8zM122 94h8v4h-8zM90 98h4v4h-4zM126 98h4v4h-4zM90 102h4v4h-4zM126 102h4v4h-4zM90 106h8v4h-8zM122 106h8v4h-8zM90 110h40v4h-40z" fill="#000000" shape-rendering="crispEdges"/>
+    <path d="M98 94h24v4h-24zM94 98h4v4h-4zM106 98h8v4h-8zM122 98h4v4h-4zM94 102h4v4h-4zM106 102h8v4h-8zM122 102h4v4h-4zM98 106h24v4h-24z" fill="#1A1815" shape-rendering="crispEdges"/>
+    <path d="M98 98h8v4h-8zM114 98h8v4h-8zM98 102h8v4h-8zM114 102h8v4h-8z" fill="#FFFDF5" shape-rendering="crispEdges"/>
+    <path d="M106 122h8v4h-8zM102 126h16v4h-16zM106 130h8v4h-8z" fill="url(#focal-grad)" shape-rendering="crispEdges"/>
+    <path d="M82 126h4v4h-4zM134 126h4v4h-4z" fill="#A69B87" shape-rendering="crispEdges"/>
+  </g>
+
+  <!-- Right Sprite: Original 8-Bit Micro-Rover / Robotics Sensor Bot -->
+  <path class="shadow-b" d="M760 162h60v4h-60zM768 160h44v8h-44z" fill="#1A1815" shape-rendering="crispEdges"/>
+  <g class="bob-right">
+    <path d="M810 82h4v4h-4zM766 114h8v4h-8zM766 118h8v4h-8zM762 134h8v4h-8zM786 134h8v4h-8zM810 134h8v4h-8zM762 138h4v4h-4zM786 138h4v4h-4zM810 138h4v4h-4z" fill="#5E5648" shape-rendering="crispEdges"/>
+    <path d="M770 86h16v4h-16zM810 86h4v4h-4zM766 90h4v4h-4zM786 90h4v4h-4zM810 90h4v4h-4zM766 94h4v4h-4zM786 94h4v4h-4zM810 94h4v4h-4zM770 98h16v4h-16zM810 98h4v4h-4zM774 102h8v4h-8zM810 102h4v4h-4zM762 106h56v4h-56zM758 110h4v4h-4zM818 110h4v4h-4zM758 114h4v4h-4zM818 114h4v4h-4zM758 118h4v4h-4zM818 118h4v4h-4zM758 122h4v4h-4zM818 122h4v4h-4zM762 126h56v4h-56zM762 130h8v4h-8zM786 130h8v4h-8zM810 130h8v4h-8zM758 134h4v4h-4zM770 134h4v4h-4zM782 134h4v4h-4zM794 134h4v4h-4zM806 134h4v4h-4zM818 134h4v4h-4zM758 138h4v4h-4zM770 138h4v4h-4zM782 138h4v4h-4zM794 138h4v4h-4zM806 138h4v4h-4zM818 138h4v4h-4zM762 142h8v4h-8zM786 142h8v4h-8zM810 142h8v4h-8z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M770 90h4v4h-4zM782 90h4v4h-4zM770 94h4v4h-4zM782 94h4v4h-4zM762 110h56v4h-56zM762 114h4v4h-4zM774 114h8v4h-8zM798 114h8v4h-8zM814 114h4v4h-4zM762 118h4v4h-4zM774 118h8v4h-8zM798 118h8v4h-8zM814 118h4v4h-4zM762 122h56v4h-56zM766 138h4v4h-4zM790 138h4v4h-4zM814 138h4v4h-4z" fill="#D8CCB2" shape-rendering="crispEdges"/>
+    <path d="M774 90h8v4h-8zM778 94h4v4h-4zM806 114h8v4h-8zM810 118h4v4h-4z" fill="#000000" shape-rendering="crispEdges"/>
+    <path d="M774 94h4v4h-4zM806 118h4v4h-4z" fill="#FFFDF5" shape-rendering="crispEdges"/>
+    <path d="M782 114h16v4h-16zM782 118h16v4h-16z" fill="url(#focal-grad)" shape-rendering="crispEdges"/>
+  </g>
+
+  <!-- Focal Pixel-Bitmap Wordmark: NAMAN MP -->
+  <g shape-rendering="crispEdges">
+    <path d="M254 62h12v6h-12zM284 62h12v6h-12zM254 68h18v6h-18zM284 68h12v6h-12zM254 74h24v6h-24zM284 74h12v6h-12zM254 80h12v6h-12zM272 80h24v6h-24zM254 86h12v6h-12zM278 86h18v6h-18zM254 92h12v6h-12zM284 92h12v6h-12zM254 98h12v6h-12zM284 98h12v6h-12zM254 104h12v6h-12zM284 104h12v6h-12zM254 110h12v6h-12zM284 110h12v6h-12zM320 62h18v6h-18zM314 68h30v6h-30zM308 74h12v6h-12zM338 74h12v6h-12zM308 80h12v6h-12zM338 80h12v6h-12zM308 86h42v6h-42zM308 92h42v6h-42zM308 98h12v6h-12zM338 98h12v6h-12zM308 104h12v6h-12zM338 104h12v6h-12zM308 110h12v6h-12zM338 110h12v6h-12zM362 62h12v6h-12zM404 62h12v6h-12zM362 68h18v6h-18zM398 68h18v6h-18zM362 74h24v6h-24zM392 74h24v6h-24zM362 80h12v6h-12zM380 80h18v6h-18zM404 80h12v6h-12zM362 86h12v6h-12zM386 86h6v6h-6zM404 86h12v6h-12zM362 92h12v6h-12zM404 92h12v6h-12zM362 98h12v6h-12zM404 98h12v6h-12zM362 104h12v6h-12zM404 104h12v6h-12zM362 110h12v6h-12zM404 110h12v6h-12zM440 62h18v6h-18zM434 68h30v6h-30zM428 74h12v6h-12zM458 74h12v6h-12zM428 80h12v6h-12zM458 80h12v6h-12zM428 86h42v6h-42zM428 92h42v6h-42zM428 98h12v6h-12zM458 98h12v6h-12zM428 104h12v6h-12zM458 104h12v6h-12zM428 110h12v6h-12zM458 110h12v6h-12zM482 62h12v6h-12zM512 62h12v6h-12zM482 68h18v6h-18zM512 68h12v6h-12zM482 74h24v6h-24zM512 74h12v6h-12zM482 80h12v6h-12zM500 80h24v6h-24zM482 86h12v6h-12zM506 86h18v6h-18zM482 92h12v6h-12zM512 92h12v6h-12zM482 98h12v6h-12zM512 98h12v6h-12zM482 104h12v6h-12zM512 104h12v6h-12zM482 110h12v6h-12zM512 110h12v6h-12zM554 62h12v6h-12zM596 62h12v6h-12zM554 68h18v6h-18zM590 68h18v6h-18zM554 74h24v6h-24zM584 74h24v6h-24zM554 80h12v6h-12zM572 80h18v6h-18zM596 80h12v6h-12zM554 86h12v6h-12zM578 86h6v6h-6zM596 86h12v6h-12zM554 92h12v6h-12zM596 92h12v6h-12zM554 98h12v6h-12zM596 98h12v6h-12zM554 104h12v6h-12zM596 104h12v6h-12zM554 110h12v6h-12zM596 110h12v6h-12zM620 62h36v6h-36zM620 68h42v6h-42zM620 74h12v6h-12zM650 74h12v6h-12zM620 80h12v6h-12zM650 80h12v6h-12zM620 86h42v6h-42zM620 92h36v6h-36zM620 98h12v6h-12zM620 104h12v6h-12zM620 110h12v6h-12z" fill="#1A1815"/>
+    <path d="M250 58h12v6h-12zM280 58h12v6h-12zM250 64h18v6h-18zM280 64h12v6h-12zM250 70h24v6h-24zM280 70h12v6h-12zM250 76h12v6h-12zM268 76h24v6h-24zM250 82h12v6h-12zM274 82h18v6h-18zM250 88h12v6h-12zM280 88h12v6h-12zM250 94h12v6h-12zM280 94h12v6h-12zM250 100h12v6h-12zM280 100h12v6h-12zM250 106h12v6h-12zM280 106h12v6h-12zM316 58h18v6h-18zM310 64h30v6h-30zM304 70h12v6h-12zM334 70h12v6h-12zM304 76h12v6h-12zM334 76h12v6h-12zM304 82h42v6h-42zM304 88h42v6h-42zM304 94h12v6h-12zM334 94h12v6h-12zM304 100h12v6h-12zM334 100h12v6h-12zM304 106h12v6h-12zM334 106h12v6h-12zM358 58h12v6h-12zM400 58h12v6h-12zM358 64h18v6h-18zM394 64h18v6h-18zM358 70h24v6h-24zM388 70h24v6h-24zM358 76h12v6h-12zM376 76h18v6h-18zM400 76h12v6h-12zM358 82h12v6h-12zM382 82h6v6h-6zM400 82h12v6h-12zM358 88h12v6h-12zM400 88h12v6h-12zM358 94h12v6h-12zM400 94h12v6h-12zM358 100h12v6h-12zM400 100h12v6h-12zM358 106h12v6h-12zM400 106h12v6h-12zM436 58h18v6h-18zM430 64h30v6h-30zM424 70h12v6h-12zM454 70h12v6h-12zM424 76h12v6h-12zM454 76h12v6h-12zM424 82h42v6h-42zM424 88h42v6h-42zM424 94h12v6h-12zM454 94h12v6h-12zM424 100h12v6h-12zM454 100h12v6h-12zM424 106h12v6h-12zM454 106h12v6h-12zM478 58h12v6h-12zM508 58h12v6h-12zM478 64h18v6h-18zM508 64h12v6h-12zM478 70h24v6h-24zM508 70h12v6h-12zM478 76h12v6h-12zM496 76h24v6h-24zM478 82h12v6h-12zM502 82h18v6h-18zM478 88h12v6h-12zM508 88h12v6h-12zM478 94h12v6h-12zM508 94h12v6h-12zM478 100h12v6h-12zM508 100h12v6h-12zM478 106h12v6h-12zM508 106h12v6h-12zM550 58h12v6h-12zM592 58h12v6h-12zM550 64h18v6h-18zM586 64h18v6h-18zM550 70h24v6h-24zM580 70h24v6h-24zM550 76h12v6h-12zM568 76h18v6h-18zM592 76h12v6h-12zM550 82h12v6h-12zM574 82h6v6h-6zM592 82h12v6h-12zM550 88h12v6h-12zM592 88h12v6h-12zM550 94h12v6h-12zM592 94h12v6h-12zM550 100h12v6h-12zM592 100h12v6h-12zM550 106h12v6h-12zM592 106h12v6h-12zM616 58h36v6h-36zM616 64h42v6h-42zM616 70h12v6h-12zM646 70h12v6h-12zM616 76h12v6h-12zM646 76h12v6h-12zM616 82h42v6h-42zM616 88h36v6h-36zM616 94h12v6h-12zM616 100h12v6h-12zM616 106h12v6h-12z" fill="#3B362E"/>
+    <path d="M246 54h12v6h-12zM276 54h12v6h-12zM246 60h18v6h-18zM276 60h12v6h-12zM246 66h24v6h-24zM276 66h12v6h-12zM246 72h12v6h-12zM264 72h24v6h-24zM246 78h12v6h-12zM270 78h18v6h-18zM246 84h12v6h-12zM276 84h12v6h-12zM246 90h12v6h-12zM276 90h12v6h-12zM246 96h12v6h-12zM276 96h12v6h-12zM246 102h12v6h-12zM276 102h12v6h-12zM312 54h18v6h-18zM306 60h30v6h-30zM300 66h12v6h-12zM330 66h12v6h-12zM300 72h12v6h-12zM330 72h12v6h-12zM300 78h42v6h-42zM300 84h42v6h-42zM300 90h12v6h-12zM330 90h12v6h-12zM300 96h12v6h-12zM330 96h12v6h-12zM300 102h12v6h-12zM330 102h12v6h-12zM354 54h12v6h-12zM396 54h12v6h-12zM354 60h18v6h-18zM390 60h18v6h-18zM354 66h24v6h-24zM384 66h24v6h-24zM354 72h12v6h-12zM372 72h18v6h-18zM396 72h12v6h-12zM354 78h12v6h-12zM378 78h6v6h-6zM396 78h12v6h-12zM354 84h12v6h-12zM396 84h12v6h-12zM354 90h12v6h-12zM396 90h12v6h-12zM354 96h12v6h-12zM396 96h12v6h-12zM354 102h12v6h-12zM396 102h12v6h-12zM432 54h18v6h-18zM426 60h30v6h-30zM420 66h12v6h-12zM450 66h12v6h-12zM420 72h12v6h-12zM450 72h12v6h-12zM420 78h42v6h-42zM420 84h42v6h-42zM420 90h12v6h-12zM450 90h12v6h-12zM420 96h12v6h-12zM450 96h12v6h-12zM420 102h12v6h-12zM450 102h12v6h-12zM474 54h12v6h-12zM504 54h12v6h-12zM474 60h18v6h-18zM504 60h12v6h-12zM474 66h24v6h-24zM504 66h12v6h-12zM474 72h12v6h-12zM492 72h24v6h-24zM474 78h12v6h-12zM498 78h18v6h-18zM474 84h12v6h-12zM504 84h12v6h-12zM474 90h12v6h-12zM504 90h12v6h-12zM474 96h12v6h-12zM504 96h12v6h-12zM474 102h12v6h-12zM504 102h12v6h-12zM546 54h12v6h-12zM588 54h12v6h-12zM546 60h18v6h-18zM582 60h18v6h-18zM546 66h24v6h-24zM576 66h24v6h-24zM546 72h12v6h-12zM564 72h18v6h-18zM588 72h12v6h-12zM546 78h12v6h-12zM570 78h6v6h-6zM588 78h12v6h-12zM546 84h12v6h-12zM588 84h12v6h-12zM546 90h12v6h-12zM588 90h12v6h-12zM546 96h12v6h-12zM588 96h12v6h-12zM546 102h12v6h-12zM588 102h12v6h-12zM612 54h36v6h-36zM612 60h42v6h-42zM612 66h12v6h-12zM642 66h12v6h-12zM612 72h12v6h-12zM642 72h12v6h-12zM612 78h42v6h-42zM612 84h36v6h-36zM612 90h12v6h-12zM612 96h12v6h-12zM612 102h12v6h-12z" fill="url(#focal-grad)"/>
+    <g clip-path="url(#wordmark-clip)">
+      <rect class="wm-shimmer" x="246" y="50" width="112" height="62" fill="url(#shimmer-grad)"/>
+    </g>
+  </g>
+
+  <!-- Crisp Subtitle Pixel Ribbon -->
+  <polygon points="196,126 704,126 704,130 708,130 708,154 704,154 704,158 196,158 196,154 192,154 192,130 196,130" fill="#0D0C0A" shape-rendering="crispEdges"/>
+  <path d="M196 126h508v4h-508zM196 154h508v4h-508zM192 130h4v24h-4zM704 130h4v24h-4z" fill="#3B362E" shape-rendering="crispEdges"/>
+  <text x="450" y="147" text-anchor="middle" class="ribbon-txt">AI AGENTS&#160;&#160;·&#160;&#160;ROS 2 ROBOTICS&#160;&#160;·&#160;&#160;BACKEND SYSTEMS</text>
+  <text x="450" y="182" text-anchor="middle" class="sub-txt">POLARIS SCHOOL OF TECHNOLOGY&#160;·&#160;BENGALURU&#160;·&#160;CLASS OF '30</text>
+
+  <!-- Bottom Scrolling 8-Bit Sonic-Style Checkered Circuit Horizon -->
+  <g clip-path="url(#floor-clip)">
+    <rect x="16" y="200" width="868" height="34" fill="#0D0C0A" shape-rendering="crispEdges"/>
+    <g class="floor-strip" shape-rendering="crispEdges">
+      <path d="M16 204h24v16h-24zM40 220h24v16h-24zM64 204h24v16h-24zM88 220h24v16h-24zM112 204h24v16h-24zM136 220h24v16h-24zM160 204h24v16h-24zM184 220h24v16h-24zM208 204h24v16h-24zM232 220h24v16h-24zM256 204h24v16h-24zM280 220h24v16h-24zM304 204h24v16h-24zM328 220h24v16h-24zM352 204h24v16h-24zM376 220h24v16h-24zM400 204h24v16h-24zM424 220h24v16h-24zM448 204h24v16h-24zM472 220h24v16h-24zM496 204h24v16h-24zM520 220h24v16h-24zM544 204h24v16h-24zM568 220h24v16h-24zM592 204h24v16h-24zM616 220h24v16h-24zM640 204h24v16h-24zM664 220h24v16h-24zM688 204h24v16h-24zM712 220h24v16h-24zM736 204h24v16h-24zM760 220h24v16h-24zM784 204h24v16h-24zM808 220h24v16h-24zM832 204h24v16h-24zM856 220h24v16h-24zM880 204h24v16h-24zM904 220h24v16h-24zM928 204h24v16h-24zM952 220h24v16h-24z" fill="#1A1815"/>
+      <path d="M24 210h8v4h-8zM48 226h8v4h-8zM50 210h4v4h-4zM26 226h4v4h-4zM72 210h8v4h-8zM96 226h8v4h-8zM98 210h4v4h-4zM74 226h4v4h-4zM120 210h8v4h-8zM144 226h8v4h-8zM146 210h4v4h-4zM122 226h4v4h-4zM168 210h8v4h-8zM192 226h8v4h-8zM194 210h4v4h-4zM170 226h4v4h-4zM216 210h8v4h-8zM240 226h8v4h-8zM242 210h4v4h-4zM218 226h4v4h-4zM264 210h8v4h-8zM288 226h8v4h-8zM290 210h4v4h-4zM266 226h4v4h-4zM312 210h8v4h-8zM336 226h8v4h-8zM338 210h4v4h-4zM314 226h4v4h-4zM360 210h8v4h-8zM384 226h8v4h-8zM386 210h4v4h-4zM362 226h4v4h-4zM408 210h8v4h-8zM432 226h8v4h-8zM434 210h4v4h-4zM410 226h4v4h-4zM456 210h8v4h-8zM480 226h8v4h-8zM482 210h4v4h-4zM458 226h4v4h-4zM504 210h8v4h-8zM528 226h8v4h-8zM530 210h4v4h-4zM506 226h4v4h-4zM552 210h8v4h-8zM576 226h8v4h-8zM578 210h4v4h-4zM554 226h4v4h-4zM600 210h8v4h-8zM624 226h8v4h-8zM626 210h4v4h-4zM602 226h4v4h-4zM648 210h8v4h-8zM672 226h8v4h-8zM674 210h4v4h-4zM650 226h4v4h-4zM696 210h8v4h-8zM720 226h8v4h-8zM722 210h4v4h-4zM698 226h4v4h-4zM744 210h8v4h-8zM768 226h8v4h-8zM770 210h4v4h-4zM746 226h4v4h-4zM792 210h8v4h-8zM816 226h8v4h-8zM818 210h4v4h-4zM794 226h4v4h-4zM840 210h8v4h-8zM864 226h8v4h-8zM866 210h4v4h-4zM842 226h4v4h-4zM888 210h8v4h-8zM912 226h8v4h-8zM914 210h4v4h-4zM890 226h4v4h-4zM936 210h8v4h-8zM960 226h8v4h-8zM962 210h4v4h-4zM938 226h4v4h-4z" fill="#3B362E"/>
+      <path d="M16 200h32v4h-32zM52 200h8v4h-8zM64 200h32v4h-32zM100 200h8v4h-8zM112 200h32v4h-32zM148 200h8v4h-8zM160 200h32v4h-32zM196 200h8v4h-8zM208 200h32v4h-32zM244 200h8v4h-8zM256 200h32v4h-32zM292 200h8v4h-8zM304 200h32v4h-32zM340 200h8v4h-8zM352 200h32v4h-32zM388 200h8v4h-8zM400 200h32v4h-32zM436 200h8v4h-8zM448 200h32v4h-32zM484 200h8v4h-8zM496 200h32v4h-32zM532 200h8v4h-8zM544 200h32v4h-32zM580 200h8v4h-8zM592 200h32v4h-32zM628 200h8v4h-8zM640 200h32v4h-32zM676 200h8v4h-8zM688 200h32v4h-32zM724 200h8v4h-8zM736 200h32v4h-32zM772 200h8v4h-8zM784 200h32v4h-32zM820 200h8v4h-8zM832 200h32v4h-32zM868 200h8v4h-8zM880 200h32v4h-32zM916 200h8v4h-8zM928 200h32v4h-32zM964 200h8v4h-8z" fill="#D8CCB2"/>
+    </g>
+  </g>
+
+  <!-- Crisp Inner Undertale Double Frame Drawn On Top -->
+  <path d="M16 12h868v4h-868zM16 234h868v4h-868zM12 16h4v218h-4zM884 16h4v218h-4zM16 16h4v4h-4zM880 16h4v4h-4zM16 230h4v4h-4zM880 230h4v4h-4z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+</svg>

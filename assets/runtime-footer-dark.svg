@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 145" width="900" height="145" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Naman MP — While True Runtime Loop</title>
+  <desc id="footer-desc">8-bit Undertale-style code dialogue frame showing Python runtime loop while True generate_random_project, build, debug, learn_something_new with a patrolling pixel rover on a circuit track.</desc>
+  <defs>
+    <linearGradient id="focal-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="52%" stop-color="#EDE2C6"/>
+      <stop offset="100%" stop-color="#C4B392"/>
+    </linearGradient>
+    <linearGradient id="focal-grad-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="52%" stop-color="#EDE2C6"/>
+      <stop offset="100%" stop-color="#C4B392"/>
+    </linearGradient>
+    <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#FFFDF5" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FFFDF5" stop-opacity="0.62"/>
+      <stop offset="58%" stop-color="#FFFDF5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B392" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#EDE2C6" stop-opacity="0.35"/>
+      <stop offset="85%" stop-color="#FFFDF5" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <defs>
+    <clipPath id="track-clip">
+      <rect x="26" y="96" width="848" height="28"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .ln {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #3B362E;
+    }
+    .code-kw {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12px;
+      font-weight: 800;
+      fill: #F5EFE0;
+    }
+    .code-fn {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #D8CCB2;
+    }
+    .code-cm {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      fill: #A69B87;
+    }
+    .tag-r {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #A69B87;
+    }
+    @keyframes rover-patrol {
+      0% { transform: translateX(0px); opacity: 1; }
+      72.18% { transform: translateX(716px); opacity: 1; }
+      72.22% { transform: translateX(716px); opacity: 0; }
+      72.26% { transform: translateX(-276px); opacity: 0; }
+      72.30% { transform: translateX(-276px); opacity: 1; }
+      100% { transform: translateX(0px); opacity: 1; }
+    }
+    @keyframes rover-bounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    .rover-move { animation: rover-patrol 11s linear infinite; }
+    .rover-bob { animation: rover-bounce 0.36s steps(2, end) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Opaque Stepped Plate & Double Undertale RPG Border -->
+  <polygon points="4,0 896,0 896,4 900,4 900,141 896,141 896,145 4,145 4,141 0,141 0,4 4,4" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M4 0h892v4h-892zM4 141h892v4h-892zM0 4h4v137h-4zM896 4h4v137h-4zM4 4h4v4h-4zM892 4h4v4h-4zM4 137h4v4h-4zM892 137h4v4h-4z" fill="#3B362E" shape-rendering="crispEdges"/>
+
+  <!-- Undertale-Style 8-Bit Code Dialogue Frame -->
+  <polygon points="28,20 872,20 872,24 876,24 876,86 872,86 872,90 28,90 28,86 24,86 24,24 28,24" fill="#0D0C0A" shape-rendering="crispEdges"/>
+  <path d="M28 20h844v4h-844zM28 86h844v4h-844zM24 24h4v62h-4zM872 24h4v62h-4z" fill="#3B362E" shape-rendering="crispEdges"/>
+  <rect x="60" y="25" width="2" height="59" fill="#3B362E" opacity="0.65" shape-rendering="crispEdges"/>
+  <text x="858" y="36" text-anchor="end" class="tag-r">RUNTIME // LOOP.PY</text>
+  <path d="M776 52h24v4h-24zM776 68h24v4h-24zM772 56h4v12h-4zM800 56h4v12h-4zM804 60h12v4h-12zM820 52h24v4h-24zM820 68h24v4h-24zM816 56h4v12h-4zM844 56h4v12h-4zM786 60h4v4h-4zM830 60h4v4h-4z" fill="#1A1815" shape-rendering="crispEdges"/>
+
+  <!-- Line Numbers -->
+  <text x="36" y="36" class="ln">01</text>
+  <text x="36" y="51" class="ln">02</text>
+  <text x="36" y="66" class="ln">03</text>
+  <text x="36" y="81" class="ln">04</text>
+
+  <!-- Tightened Python Loop -->
+  <text x="74" y="36"><tspan class="code-kw">while</tspan><tspan class="code-fn"> </tspan><tspan class="code-kw">True</tspan><tspan class="code-fn">:</tspan></text>
+  <text x="103" y="51"><tspan class="code-fn">idea = </tspan><tspan class="code-kw">generate_random_project</tspan><tspan class="code-fn">()</tspan></text>
+  <text x="103" y="66"><tspan class="code-kw">build</tspan><tspan class="code-fn">(idea); </tspan><tspan class="code-kw">debug</tspan><tspan class="code-fn">(idea); </tspan><tspan class="code-kw">learn_something_new</tspan><tspan class="code-fn">()</tspan></text>
+  <text x="103" y="81" class="code-cm"># TODO: actually ship v1 before starting v2</text>
+
+  <!-- Bottom Pixel Circuit Track Lane -->
+  <rect x="24" y="94" width="852" height="32" fill="#000000" shape-rendering="crispEdges"/>
+  <path d="M24 94h852v2h-852zM24 124h852v2h-852zM24 94h2v32h-2zM874 94h2v32h-2z" fill="#3B362E" shape-rendering="crispEdges"/>
+
+  <g clip-path="url(#track-clip)">
+    <!-- Subtle PCB Circuit Floor Rail & Vias -->
+    <rect x="26" y="121" width="848" height="2" fill="#1A1815" shape-rendering="crispEdges"/>
+    <path d="M44 121h8v3h-8zM92 121h8v3h-8zM140 121h8v3h-8zM188 121h8v3h-8zM236 121h8v3h-8zM284 121h8v3h-8zM332 121h8v3h-8zM380 121h8v3h-8zM428 121h8v3h-8zM476 121h8v3h-8zM524 121h8v3h-8zM572 121h8v3h-8zM620 121h8v3h-8zM668 121h8v3h-8zM716 121h8v3h-8zM764 121h8v3h-8zM812 121h8v3h-8z" fill="#3B362E" shape-rendering="crispEdges"/>
+    <path d="M68 119h4v2h-4zM46 98h4v2h-4zM116 119h4v2h-4zM94 98h4v2h-4zM164 119h4v2h-4zM142 98h4v2h-4zM212 119h4v2h-4zM190 98h4v2h-4zM260 119h4v2h-4zM238 98h4v2h-4zM308 119h4v2h-4zM286 98h4v2h-4zM356 119h4v2h-4zM334 98h4v2h-4zM404 119h4v2h-4zM382 98h4v2h-4zM452 119h4v2h-4zM430 98h4v2h-4zM500 119h4v2h-4zM478 98h4v2h-4zM548 119h4v2h-4zM526 98h4v2h-4zM596 119h4v2h-4zM574 98h4v2h-4zM644 119h4v2h-4zM622 98h4v2h-4zM692 119h4v2h-4zM670 98h4v2h-4zM740 119h4v2h-4zM718 98h4v2h-4zM788 119h4v2h-4zM766 98h4v2h-4zM836 119h4v2h-4zM814 98h4v2h-4z" fill="#1A1815" shape-rendering="crispEdges"/>
+
+    <!-- Patrolling 8-Bit Pixel Rover + Warm Gradient Glow Trail -->
+    <g class="rover-move">
+      <rect x="178" y="111" width="82" height="2" fill="url(#trail-grad)" shape-rendering="crispEdges"/><rect x="164" y="113" width="96" height="4" fill="url(#trail-grad)" shape-rendering="crispEdges"/><rect x="190" y="117" width="70" height="2" fill="url(#trail-grad)" shape-rendering="crispEdges"/>
+      <g class="rover-bob">
+        <path d="M264 102h2v2h-2z" fill="#5E5648" shape-rendering="crispEdges"/>
+    <path d="M264 104h2v2h-2zM276 104h8v2h-8zM264 106h2v2h-2zM274 106h2v2h-2zM284 106h2v2h-2zM264 108h2v2h-2zM272 108h2v2h-2zM284 108h2v2h-2zM262 110h30v2h-30zM260 112h2v2h-2zM292 112h2v2h-2zM260 114h2v2h-2zM292 114h2v2h-2zM262 116h30v2h-30zM264 118h2v2h-2zM270 118h2v2h-2zM274 118h2v2h-2zM280 118h2v2h-2zM284 118h2v2h-2zM290 118h2v2h-2zM266 120h4v2h-4zM276 120h4v2h-4zM286 120h4v2h-4z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+    <path d="M276 106h8v2h-8zM274 108h2v2h-2zM282 108h2v2h-2zM262 112h4v2h-4zM286 112h6v2h-6zM262 114h30v2h-30zM266 118h4v2h-4zM276 118h4v2h-4zM286 118h4v2h-4z" fill="#D8CCB2" shape-rendering="crispEdges"/>
+    <path d="M276 108h4v2h-4z" fill="#000000" shape-rendering="crispEdges"/>
+    <path d="M280 108h2v2h-2z" fill="#FFFDF5" shape-rendering="crispEdges"/>
+    <path d="M266 112h20v2h-20z" fill="url(#focal-grad)" shape-rendering="crispEdges"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Inner Undertale Double Frame -->
+  <path d="M16 10h868v4h-868zM16 131h868v4h-868zM12 14h4v117h-4zM884 14h4v117h-4zM16 14h4v4h-4zM880 14h4v4h-4zM16 127h4v4h-4zM880 127h4v4h-4z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+</svg>

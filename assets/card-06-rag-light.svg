@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 156" width="440" height="156" role="img" aria-labelledby="card-06-rag-title">
+  <title id="card-06-rag-title">Retrieval-Augmented Systems — SYS-06 · RETRIEVAL</title>
+  <defs>
+    <linearGradient id="focalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#2E2921"/>
+      <stop offset="100%" stop-color="#5E5443"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sprite-idle { animation: spriteStep 1.2s steps(2, end) infinite; }
+    .sparkle-a { animation: sparkleFlipA 1.2s steps(2, end) infinite; }
+    .sparkle-b { animation: sparkleFlipB 1.2s steps(2, end) infinite; }
+    @keyframes spriteStep {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes sparkleFlipA {
+      0% { opacity: 0.95; }
+      50% { opacity: 0.15; }
+      100% { opacity: 0.95; }
+    }
+    @keyframes sparkleFlipB {
+      0% { opacity: 0.15; }
+      50% { opacity: 0.95; }
+      100% { opacity: 0.15; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    </style>
+
+  <!-- Full-bleed opaque plate for GitHub Light / Dark Default / Dark Dimmed safety -->
+  <rect width="440" height="156" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <polygon points="8,4 432,4 432,8 436,8 436,148 432,148 432,152 8,152 8,148 4,148 4,8 8,8" fill="#EDE4CE" shape-rendering="crispEdges"/>
+  <path d="M8 4h424v2h-424zM8 150h424v2h-424zM4 8h2v140h-2zM434 8h2v140h-2zM6 6h2v2h-2zM6 6h2v2h-2zM432 6h2v2h-2zM432 6h2v2h-2zM6 148h2v2h-2zM6 148h2v2h-2zM432 148h2v2h-2zM432 148h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+  <path d="M12 8h416v2h-416zM12 146h416v2h-416zM8 12h2v132h-2zM430 12h2v132h-2zM10 10h2v2h-2zM428 10h2v2h-2zM10 144h2v2h-2zM428 144h2v2h-2z" fill="#B5A78C" shape-rendering="crispEdges"/>
+
+  <!-- Top Cartridge Header -->
+  <g>
+    <rect x="10" y="10" width="420" height="20" fill="#DFD4BA" shape-rendering="crispEdges"/>
+    <rect x="10" y="30" width="420" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <path d="M20 17h2v2h-2zM18 19h6v2h-6zM20 21h2v2h-2z" fill="#24211C" shape-rendering="crispEdges"/>
+    <text x="30" y="24" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.0" font-weight="700" fill="#24211C">SYS-06 · RETRIEVAL</text>
+    <rect x="330" y="15" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/><rect x="330" y="19" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/><rect x="330" y="23" width="22" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <text x="422" y="24" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="700" fill="#4D463B">[ RAG ]</text>
+  </g>
+
+  <!-- 8-Bit Sprite Chamber -->
+  <g>
+    <polygon points="16,38 72,38 72,40 74,40 74,104 72,104 72,106 16,106 16,104 14,104 14,40 16,40" fill="#F5EFE0" shape-rendering="crispEdges"/>
+  <path d="M16 38h56v2h-56zM16 104h56v2h-56zM14 40h2v64h-2zM72 40h2v64h-2zM14 40h2v0h-2zM16 38h0v2h-0zM72 40h2v0h-2zM72 38h0v2h-0zM14 104h2v0h-2zM16 104h0v2h-0zM72 104h2v0h-2zM72 104h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <rect x="26" y="98" width="36" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+    <g class="sparkle-a"><path d="M20 43h1v1h-1zM19 44h3v1h-3zM20 45h1v1h-1z" fill="#000000" shape-rendering="crispEdges"/></g>
+    <g class="sparkle-b"><path d="M67 91h1v1h-1zM66 92h3v1h-3zM67 93h1v1h-1z" fill="#4D463B" shape-rendering="crispEdges"/></g>
+    <g class="sprite-idle">
+      <path d="M41 47h6v3h-6zM38 50h3v3h-3zM41 50h6v3h-6zM47 50h3v3h-3zM35 53h3v3h-3zM38 53h3v3h-3zM47 53h3v3h-3zM50 53h3v3h-3zM32 56h3v3h-3zM35 56h3v3h-3zM50 56h3v3h-3zM53 56h3v3h-3zM29 59h3v3h-3zM32 59h3v3h-3zM41 59h6v3h-6zM53 59h3v3h-3zM56 59h3v3h-3zM32 62h3v3h-3zM53 62h3v3h-3zM35 65h3v3h-3zM50 65h3v3h-3zM38 68h12v3h-12zM23 74h9v3h-9zM38 74h12v3h-12zM56 74h9v3h-9zM23 77h3v3h-3zM29 77h3v3h-3zM38 77h3v3h-3zM47 77h3v3h-3zM56 77h3v3h-3zM62 77h3v3h-3zM23 80h42v3h-42zM23 83h3v3h-3zM29 83h3v3h-3zM38 83h3v3h-3zM47 83h3v3h-3zM56 83h3v3h-3zM62 83h3v3h-3zM23 86h9v3h-9zM38 86h12v3h-12zM56 86h9v3h-9zM29 89h30v3h-30z" fill="#000000" shape-rendering="crispEdges"/>
+      <path d="M41 53h6v3h-6zM38 56h12v3h-12zM35 59h3v3h-3zM50 59h3v3h-3zM38 62h12v3h-12z" fill="#4D463B" shape-rendering="crispEdges"/>
+      <path d="M38 59h3v3h-3zM47 59h3v3h-3zM26 77h3v3h-3zM41 77h6v3h-6zM59 77h3v3h-3zM26 83h3v3h-3zM41 83h6v3h-6zM59 83h3v3h-3z" fill="#F5EFE0" shape-rendering="crispEdges"/>
+      <path d="M35 62h3v3h-3zM50 62h3v3h-3zM38 65h12v3h-12z" fill="#24211C" shape-rendering="crispEdges"/>
+    </g>
+  </g>
+
+  <!-- Project Title & Engineering Mechanism -->
+  <text x="86" y="55" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.2" font-weight="700" fill="#000000">Retrieval-Augmented Systems</text>
+  <text x="86" y="76" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">Hybrid retrieval, vector search, local</text>
+  <text x="86" y="93" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.4" fill="#24211C">embeddings, and grounded context QA.</text>
+
+
+  <!-- Bottom Tech Stack Pills -->
+  <rect x="14" y="112" width="412" height="2" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <g>
+  <polygon points="16,120 88,120 88,122 90,122 90,138 88,138 88,140 16,140 16,138 14,138 14,122 16,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M16 120h72v2h-72zM16 138h72v2h-72zM14 122h2v16h-2zM88 122h2v16h-2zM14 122h2v0h-2zM16 120h0v2h-0zM88 122h2v0h-2zM88 120h0v2h-0zM14 138h2v0h-2zM16 138h0v2h-0zM88 138h2v0h-2zM88 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="52" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">LangChain</text>
+</g><g>
+  <polygon points="98,120 164,120 164,122 166,122 166,138 164,138 164,140 98,140 98,138 96,138 96,122 98,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M98 120h66v2h-66zM98 138h66v2h-66zM96 122h2v16h-2zM164 122h2v16h-2zM96 122h2v0h-2zM98 120h0v2h-0zM164 122h2v0h-2zM164 120h0v2h-0zM96 138h2v0h-2zM98 138h0v2h-0zM164 138h2v0h-2zM164 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="131" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">ChromaDB</text>
+</g><g>
+  <polygon points="174,120 226,120 226,122 228,122 228,138 226,138 226,140 174,140 174,138 172,138 172,122 174,122" fill="#DFD4BA" shape-rendering="crispEdges"/>
+  <path d="M174 120h52v2h-52zM174 138h52v2h-52zM172 122h2v16h-2zM226 122h2v16h-2zM172 122h2v0h-2zM174 120h0v2h-0zM226 122h2v0h-2zM226 120h0v2h-0zM172 138h2v0h-2zM174 138h0v2h-0zM226 138h2v0h-2zM226 138h0v2h-0z" fill="#B5A78C" shape-rendering="crispEdges"/>
+  <text x="200" y="133" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#24211C">Ollama</text>
+</g>
+  <path d="M411 125h2v2h-2zM413 127h2v2h-2zM415 129h2v2h-2zM413 131h2v2h-2zM411 133h2v2h-2zM418 125h2v2h-2zM420 127h2v2h-2zM422 129h2v2h-2zM420 131h2v2h-2zM418 133h2v2h-2z" fill="#4D463B" shape-rendering="crispEdges"/>
+</svg>

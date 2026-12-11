@@ -1,0 +1,44 @@
+name: Update Arcade Telemetry
+
+on:
+  schedule:
+    # Daily refresh at 06:00 UTC (11:30 IST)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-arcade-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate arcade telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/update_arcade_stats.py --user "${{ github.repository_owner }}"
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git add assets/arcade-stats-dark.svg assets/arcade-stats-light.svg
+          if git diff --cached --quiet; then
+            echo "No telemetry changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(telemetry): refresh arcade stats SVGs"
+          git push
