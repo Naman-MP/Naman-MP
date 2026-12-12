@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Naman MP Arcade Telemetry — PUBLIC REPOS: 16 | ACTIVE SPRINT: BIZ AGENT | CLASS OF: 2030 · BLR | TIME ESTIMATE: 2H -&gt; INF">
-  <title>Naman MP — Arcade Telemetry (PUBLIC REPOS: 16 | ACTIVE SPRINT: BIZ AGENT | CLASS OF: 2030 · BLR | TIME ESTIMATE: 2H -&gt; INF)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Naman MP Arcade Telemetry — PUBLIC REPOS: 22 | COMMITS (YR): 35 | TOTAL STARS: 1 | TIME ESTIMATE: 2H -&gt; INF">
+  <title>Naman MP — Arcade Telemetry (PUBLIC REPOS: 22 | COMMITS (YR): 35 | TOTAL STARS: 1 | TIME ESTIMATE: 2H -&gt; INF)</title>
   <defs>
     <linearGradient id="focal-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#000000"/>
@@ -124,7 +124,7 @@
     <rect x="34" y="32" width="12" height="2" fill="#24211C"/>
     </g>
     <text x="52" y="32" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#24211C">PUBLIC REPOS</text>
-    <text x="34" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">16</text>
+    <text x="34" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">22</text>
     <text x="34" y="80" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4D463B">GITHUB / NAMAN-MP</text>
   </g>
   <g id="cell-2">
@@ -136,9 +136,9 @@
     <rect x="256" y="30" width="4" height="2" fill="#24211C"/>
     <rect x="254" y="32" width="4" height="2" fill="#24211C"/>
     </g>
-    <text x="270" y="32" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#24211C">ACTIVE SPRINT</text>
-    <text x="252" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">BIZ AGENT</text>
-    <text x="252" y="80" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4D463B">BUILDING NOW</text>
+    <text x="270" y="32" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#24211C">COMMITS (YR)</text>
+    <text x="252" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">35</text>
+    <text x="252" y="80" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4D463B">SPRINT: BIZ AGENT</text>
   </g>
   <g id="cell-3">
     <g shape-rendering="crispEdges">
@@ -151,9 +151,9 @@
     <rect x="469" y="32" width="2" height="2" fill="#24211C"/>
     <rect x="479" y="32" width="2" height="2" fill="#24211C"/>
     </g>
-    <text x="487" y="32" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#24211C">CLASS OF</text>
-    <text x="469" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">2030 · BLR</text>
-    <text x="469" y="80" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4D463B">POLARIS · APPLIED AI</text>
+    <text x="487" y="32" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#24211C">TOTAL STARS</text>
+    <text x="469" y="61" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="0.4" fill="#000000">1</text>
+    <text x="469" y="80" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4D463B">CLASS OF 2030 · BLR</text>
   </g>
   <g id="cell-4">
     <g shape-rendering="crispEdges">
